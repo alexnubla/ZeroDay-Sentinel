@@ -1,0 +1,24 @@
+name: Daily Threat Digest
+
+on:
+  schedule:
+    - cron: '0 15 * * *' # 15:00 UTC is 08:00 AM PST
+  workflow_dispatch:
+
+jobs:
+  scan-and-report:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.10'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run Sentinel Scan
+        run: python sentinel.py
