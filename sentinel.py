@@ -1,36 +1,41 @@
 import feedparser
 import requests
 import re
-import os
 from datetime import datetime, timedelta
 
 # Configuration
-REPO_OWNER = "alex-nubla" # Replace with your GitHub username
+REPO_OWNER = "alex-nubla" # Replace with your actual GitHub username
 REPO_NAME = "ZeroDay-Sentinel"
 GITHUB_RAW_URL = f"https://raw.githubusercontent.com/{REPO_OWNER}/{REPO_NAME}/main/rss-sources.md"
 
-# Logic derived from your "What's Relevant" section
+# 1. RELEVANT Keywords (The "Signal")
+# Focused on technical substance, AI/Security intersection, and cloud infrastructure.
 RELEVANT_KEYWORDS = [
     'cve', 'exploit', 'zero-day', 'ai', 'llm', 'cloud', 'breach', 
     'supply chain', 'npm', 'pypi', 'container', 'kubernetes', 
     'privilege escalation', 'injection', 'bypass', 'jailbreak', 
-    'prompt injection', 'agent', 'model release'
+    'prompt injection', 'agent', 'model release', 'iam', 'misconfiguration'
 ]
 
-# Logic derived from your "Skippable" section
+# 2. SKIPPABLE Keywords (The "Noise")
+# Items to ignore based on your "Skippable" section.
 SKIP_KEYWORDS = [
     'phishing kit', 'career', 'recruitment', 'opinion', 'marketing',
-    'cost optimization', 'generic enterprise'
+    'cost optimization', 'generic enterprise', 'ransomware victim'
 ]
 
 def get_rss_links():
     """Fetches rss-sources.md and extracts all valid RSS/Atom URLs."""
-    response = requests.get(GITHUB_RAW_URL)
-    if response.status_code != 200:
+    try:
+        response = requests.get(GITHUB_RAW_URL, timeout=10)
+        if response.status_code != 200:
+            return []
+        # Regex to find URLs ending in .xml, .rss, or /feed
+        urls = re.findall(r'(https?://[^\s]+(?:\.xml|\.rss|/feed))', response.text)
+        return list(set(urls))
+    except Exception as e:
+        print(f"Error fetching source list: {e}")
         return []
-    # Regex to find URLs ending in .xml, .rss, or /feed
-    urls = re.findall(r'(https?://[^\s]+(?:\.xml|\.rss|/feed))', response.text)
-    return list(set(urls))
 
 def is_relevant(title):
     """Checks if an item matches our 'Relevant' criteria and avoids 'Skippable' ones."""
@@ -51,6 +56,7 @@ def fetch_new_items(feeds, hours=24):
         try:
             feed = feedparser.parse(url)
             for entry in feed.entries:
+                # Check if the item has a date and if it's recent
                 if hasattr(entry, 'published_parsed') and entry.published_parsed:
                     item_date = datetime(*entry.published_parsed[:6])
                     if item_date > cutoff_time:
@@ -58,7 +64,7 @@ def fetch_new_items(feeds, hours=24):
                             new_items.append({
                                 'title': entry.title,
                                 'link': entry.link,
-                                'source': feed.feed.title
+                                'source': feed.feed.title if hasattr(feed.feed, 'title') else url
                             })
         except Exception:
             continue
