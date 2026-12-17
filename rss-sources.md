@@ -40,6 +40,7 @@ These are the sources the fetcher checks during each digest run.
 - Simon Willison — https://simonwillison.net/atom/everything/
 - Lilian Weng (OpenAI) — https://lilianweng.github.io/index.xml
 - The Verge AI — https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
+- Latest AI model releases - https://www.nocode.mba/ai-release-tracker
 
 ## Twitter / X (manual — automation blocked)
 
