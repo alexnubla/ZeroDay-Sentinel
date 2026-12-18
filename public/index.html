@@ -367,17 +367,25 @@
             }).join('');
         }
 
-        // Initialize Date Navigation
-        function initDateNav() {
+        // Initialize Date Navigation (Only shows dates with existing data)
+        async function initDateNav() {
             const nav = document.getElementById('date-nav');
-            const dates = [];
+            const validDates = [];
+            
+            // Check last 7 days for existing JSON files
             for (let i = 0; i < 7; i++) {
                 const d = new Date();
                 d.setDate(d.getDate() - i);
-                dates.push(d.toISOString().split('T')[0]);
+                const dateStr = d.toISOString().split('T')[0];
+                
+                try {
+                    const res = await fetch(`data/${dateStr}.json`, { method: 'HEAD' });
+                    if (res.ok) validDates.push(dateStr);
+                } catch (e) { /* Skip missing files */ }
             }
             
-            nav.innerHTML = dates.map(d => 
+            // Render only valid dates + Weekly View
+            nav.innerHTML = validDates.map(d => 
                 `<button class="date-btn ${d === currentDate ? 'active' : ''}" 
                          data-date="${d}">${new Date(d).toLocaleDateString(undefined, {month:'short', day:'numeric'})}</button>`
             ).join('') + 
