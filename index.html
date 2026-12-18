@@ -198,12 +198,20 @@
     </footer>
 
     <script>
+        // Expanded Granular Tag Map (Distinct from Top-Level Filters)
         const TAG_MAP = {
             'csharp': ['csharp', '.net', 'asp.net', 'iis'],
             'php': ['php', 'apache mod_php'],
-            'ai': ['ai', 'llm', 'agent', 'prompt injection', 'jailbreak', 'model release', 'claude', 'chatgpt', 'gemini', 'qwen', 'mistral'],
-            'cloud': ['cloud', 'aws', 'azure', 'gcp', 'kubernetes', 'container', 'iam', 'bedrock', 'agentcore'],
-            'vulnerability': ['soc2', 'compliance', 'audit', 'cisa', 'kev', 'vulnerability', 'cve', 'exploit', 'patch', 'rce', 'zero-day', 'breach']
+            'ai': ['ai', 'llm', 'agent', 'model release', 'claude', 'chatgpt', 'gemini', 'qwen', 'mistral'],
+            'ai-safety': ['prompt injection', 'jailbreak', 'guardrail', 'adversarial', 'red team', 'alignment'],
+            'cloud': ['aws', 'azure', 'gcp', 'kubernetes', 'container', 'iam', 'bedrock', 'agentcore'],
+            'vulnerability': ['cve', 'exploit', 'rce', 'zero-day', 'privilege escalation', 'bypass'],
+            'supply-chain': ['npm', 'pypi', 'github actions', 'dependency', 'sbom', 'typosquatting'],
+            'malware': ['ransomware', 'trojan', 'backdoor', 'c2', 'implant', 'loader'],
+            'breach': ['data breach', 'exfiltration', 'leak', 'compromise', 'unauthorized access'],
+            'app-sec': ['xss', 'sql injection', 'auth bypass', 'csrf', 'ssrf', 'deserialization'],
+            'compliance': ['soc2', 'gdpr', 'nist', 'iso 27001', 'audit', 'cisa kev'],
+            'patch': ['security update', 'mitigation', 'fix', 'remediation', 'hotfix']
         };
 
         let allThreats = [];
@@ -367,38 +375,38 @@
             }).join('');
         }
 
-// Initialize Date Navigation (Shows "Today" + Past 6 Days + Weekly View)
-async function initDateNav() {
-    const nav = document.getElementById('date-nav');
-    const validDates = [];
-    
-    // Check last 7 days for existing JSON files
-    for (let i = 0; i < 7; i++) {
-        const d = new Date();
-        d.setDate(d.getDate() - i);
-        const dateStr = d.toISOString().split('T')[0];
-        
-        try {
-            const res = await fetch(`data/${dateStr}.json`, { method: 'HEAD' });
-            if (res.ok) validDates.push(dateStr);
-        } catch (e) { /* Skip missing files */ }
-    }
-    
-    // Render dates with "Today" label for the first entry
-    nav.innerHTML = validDates.map((d, index) => {
-        const label = index === 0 ? 'Today' : new Date(d).toLocaleDateString(undefined, {month:'short', day:'numeric'});
-        return `<button class="date-btn ${d === currentDate ? 'active' : ''}" 
-                 data-date="${d}">${label}</button>`;
-    }).join('') + 
-    `<button class="date-btn weekly-btn ${currentDate === 'weekly' ? 'active' : ''}" data-date="weekly">📅 7-Day View</button>`;
-    
-    nav.querySelectorAll('.date-btn').forEach(btn => {
-        btn.addEventListener('click', () => {
-            loadData(btn.dataset.date);
-            updateHash();
-        });
-    });
-}
+        // Initialize Date Navigation (Shows "Today" + Past 6 Days + Weekly View)
+        async function initDateNav() {
+            const nav = document.getElementById('date-nav');
+            const validDates = [];
+            
+            // Check last 7 days for existing JSON files
+            for (let i = 0; i < 7; i++) {
+                const d = new Date();
+                d.setDate(d.getDate() - i);
+                const dateStr = d.toISOString().split('T')[0];
+                
+                try {
+                    const res = await fetch(`data/${dateStr}.json`, { method: 'HEAD' });
+                    if (res.ok) validDates.push(dateStr);
+                } catch (e) { /* Skip missing files */ }
+            }
+            
+            // Render dates with "Today" label for the first entry
+            nav.innerHTML = validDates.map((d, index) => {
+                const label = index === 0 ? 'Today' : new Date(d).toLocaleDateString(undefined, {month:'short', day:'numeric'});
+                return `<button class="date-btn ${d === currentDate ? 'active' : ''}" 
+                         data-date="${d}">${label}</button>`;
+            }).join('') + 
+            `<button class="date-btn weekly-btn ${currentDate === 'weekly' ? 'active' : ''}" data-date="weekly">📅 7-Day View</button>`;
+            
+            nav.querySelectorAll('.date-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    loadData(btn.dataset.date);
+                    updateHash();
+                });
+            });
+        }
 
         // Tab click handlers
         document.querySelectorAll('.tab-btn').forEach(btn => {
