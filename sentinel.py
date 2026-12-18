@@ -14,14 +14,12 @@ REPO_OWNER = "alexnubla"
 REPO_NAME = "ZeroDay-Sentinel"
 GITHUB_RAW_URL = f"https://raw.githubusercontent.com/{REPO_OWNER}/{REPO_NAME}/main/rss-sources.md"
 
-# Email Configuration (Loaded from GitHub Secrets)
 SMTP_SERVER = os.getenv("SMTP_SERVER", "smtp.gmail.com")
 SMTP_PORT = int(os.getenv("SMTP_PORT", "587"))
 SENDER_EMAIL = os.getenv("SENDER_EMAIL", "")
 SENDER_PASSWORD = os.getenv("SENDER_PASSWORD", "")
 RECIPIENT_EMAILS = [e.strip() for e in os.getenv("RECIPIENT_EMAILS", "").split(",") if e.strip()]
 
-# Signal vs Noise Keywords (Derived from rss-sources.md)
 RELEVANT_KEYWORDS = [
     'cve', 'exploit', 'zero-day', 'ai', 'llm', 'cloud', 'breach', 
     'supply chain', 'npm', 'pypi', 'container', 'kubernetes', 
@@ -43,27 +41,33 @@ def get_rss_links():
     try:
         response = requests.get(GITHUB_RAW_URL, timeout=10)
         if response.status_code != 200:
+            print(f"❌ Failed to fetch rss-sources.md: HTTP {response.status_code}")
             return []
         
-        # Robust regex matching Feedburner, /feed, .xml, .rss, /atom paths
+        # DEBUG: Print first 200 chars to verify content
+        print(f"DEBUG: Fetched {len(response.text)} chars from rss-sources.md")
+        
+        # Updated Regex: Captures Feedburner, /feed, .xml, .rss, /atom paths
         urls = re.findall(
             r'(https?://[^\s\)]+(?:\.xml|\.rss|/feed/?|/atom/?|/TheHackersNews))', 
             response.text
         )
-        return list(set([u.rstrip('/') for u in urls]))
+        
+        cleaned_urls = list(set([u.rstrip('/') for u in urls]))
+        print(f"DEBUG: Extracted {len(cleaned_urls)} unique RSS URLs")
+        return cleaned_urls
+        
     except Exception as e:
         print(f"❌ Error fetching source list: {e}")
         return []
 
 def is_relevant(title):
-    """Filters items based on Relevant vs Skippable criteria."""
     lower_title = title.lower()
     if any(kw in lower_title for kw in SKIP_KEYWORDS):
         return False
     return any(kw in lower_title for kw in RELEVANT_KEYWORDS)
 
 def fetch_new_items(feeds, hours=24):
-    """Scans feeds for relevant items within the specified timeframe."""
     new_items = []
     cutoff_time = datetime.now() - timedelta(hours=hours)
     
@@ -84,7 +88,6 @@ def fetch_new_items(feeds, hours=24):
     return new_items
 
 def send_email(threats):
-    """Formats and sends the threat digest via SMTP."""
     if not SENDER_EMAIL or not RECIPIENT_EMAILS:
         print("⚠️ Email credentials missing. Skipping send.")
         return
@@ -123,7 +126,6 @@ if __name__ == "__main__":
     links = get_rss_links()
     print(f"📡 Monitoring {len(links)} sources from rss-sources.md")
     
-    # PRODUCTION MODE: Scan last 24 hours for daily intelligence
     threats = fetch_new_items(links, hours=24) 
     
     if threats:
