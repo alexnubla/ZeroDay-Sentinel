@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T17:09:56.650264",
+  "last_updated": "2026-12-18T17:39:27.475330",
   "total_sources_monitored": 33,
   "relevant_threats": [
     {
@@ -13,34 +13,24 @@
       "source": "AWS Security Blog"
     },
     {
-      "title": "In Other News: Deloitte Breach Affects 390k, Google\u2019s Gemini Titanium, Record Crypto Theft",
-      "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
-      "source": "SecurityWeek"
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "AI News & Artificial Intelligence | TechCrunch"
     },
     {
-      "title": "Fake Job Interview Led to 1Password Data Breach",
-      "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-      "source": "SecurityWeek"
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "AI News & Artificial Intelligence | TechCrunch"
     },
     {
-      "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
-      "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-      "source": "SecurityWeek"
+      "title": "Mistral takes aim at China\u2019s open AI dominance with two new models",
+      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "source": "AI News & Artificial Intelligence | TechCrunch"
     },
     {
-      "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
-      "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-      "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "The Com\u2019s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
-      "link": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
-      "source": "Unit 42"
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "source": "AI News & Artificial Intelligence | TechCrunch"
     },
     {
       "title": "FBI warns of fake \u2018CITA Lab\u2019 company operating as North Korean front for blockchain attacks",
@@ -83,31 +73,6 @@
       "source": "The Decoder"
     },
     {
-      "title": "Meta\u2019s massive AI data center is putting Congress\u2019 new permitting law to the test",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "source": "AI | The Verge"
-    },
-    {
-      "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
-      "source": "darkreading"
-    },
-    {
-      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
-      "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
-      "source": "darkreading"
-    },
-    {
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "source": "Hugging Face - Blog"
-    },
-    {
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "source": "Hugging Face - Blog"
-    },
-    {
       "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
       "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
       "source": "The Hacker News"
@@ -138,26 +103,6 @@
       "source": "The Hacker News"
     },
     {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "source": "AI News & Artificial Intelligence | TechCrunch"
-    },
-    {
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "source": "AI News & Artificial Intelligence | TechCrunch"
-    },
-    {
-      "title": "Mistral takes aim at China\u2019s open AI dominance with two new models",
-      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "source": "AI News & Artificial Intelligence | TechCrunch"
-    },
-    {
-      "title": "Claude will now let you trigger tasks and write emails by voice",
-      "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "source": "AI News & Artificial Intelligence | TechCrunch"
-    },
-    {
       "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
       "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
       "source": "BleepingComputer"
@@ -181,6 +126,61 @@
       "title": "Redis suffers security breach exposing customer database backups",
       "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
       "source": "BleepingComputer"
+    },
+    {
+      "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+      "source": "darkreading"
+    },
+    {
+      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+      "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+      "source": "darkreading"
+    },
+    {
+      "title": "The Com\u2019s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+      "link": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+      "source": "Unit 42"
+    },
+    {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face - Blog"
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "Hugging Face - Blog"
+    },
+    {
+      "title": "Meta\u2019s massive AI data center is putting Congress\u2019 new permitting law to the test",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "source": "AI | The Verge"
+    },
+    {
+      "title": "In Other News: Deloitte Breach Affects 390k, Google\u2019s Gemini Titanium, Record Crypto Theft",
+      "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Fake Job Interview Led to 1Password Data Breach",
+      "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+      "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+      "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+      "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+      "source": "SecurityWeek"
     }
   ]
 }
