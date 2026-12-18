@@ -12,6 +12,8 @@
             --link-color: #0066cc;
             --border-color: #eaeaea;
             --meta-color: #666666;
+            --tab-active-bg: #0d1117;
+            --tab-active-text: #ffffff;
             --font-main: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
         }
@@ -24,6 +26,8 @@
                 --link-color: #58a6ff;
                 --border-color: #30363d;
                 --meta-color: #8b949e;
+                --tab-active-bg: #58a6ff;
+                --tab-active-text: #0d1117;
             }
         }
 
@@ -55,7 +59,7 @@
             height: 64px;
             border-radius: 12px;
             overflow: hidden;
-            background: #0a192f; /* Matches logo background */
+            background: #0a192f;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -82,31 +86,36 @@
             font-family: var(--font-mono);
         }
 
-        /* Filter Controls */
-        .filters {
+        /* Tab Navigation */
+        .tabs {
             display: flex;
-            gap: 0.5rem;
+            gap: 0.25rem;
             margin-bottom: 2rem;
-            flex-wrap: wrap;
+            border-bottom: 1px solid var(--border-color);
+            overflow-x: auto;
+            padding-bottom: 1px;
         }
 
-        .filter-btn {
+        .tab-btn {
             background: transparent;
-            border: 1px solid var(--border-color);
+            border: none;
             color: var(--meta-color);
-            padding: 0.25rem 0.75rem;
-            border-radius: 4px;
-            font-size: 0.8rem;
+            padding: 0.75rem 1.25rem;
+            font-size: 0.85rem;
             cursor: pointer;
             transition: all 0.2s ease;
             font-family: var(--font-mono);
+            white-space: nowrap;
+            position: relative;
         }
 
-        .filter-btn:hover { border-color: var(--text-color); color: var(--text-color); }
-        .filter-btn.active { 
-            background: var(--text-color); 
-            color: var(--bg-color); 
-            border-color: var(--text-color); 
+        .tab-btn:hover { color: var(--text-color); }
+        
+        .tab-btn.active { 
+            color: var(--tab-active-text);
+            background: var(--tab-active-bg);
+            border-radius: 6px 6px 0 0;
+            font-weight: 600;
         }
 
         /* Threat Feed */
@@ -128,6 +137,7 @@
             display: flex;
             align-items: center;
             gap: 0.5rem;
+            flex-wrap: wrap;
         }
 
         .source-badge {
@@ -172,13 +182,14 @@
         @media (max-width: 480px) {
             header { flex-direction: column; text-align: center; gap: 0.75rem; }
             .logo-container { width: 56px; height: 56px; }
+            .tabs { gap: 0; }
+            .tab-btn { padding: 0.75rem 0.75rem; font-size: 0.75rem; }
         }
     </style>
 </head>
 <body>
     <header>
         <div class="logo-container">
-            <!-- Ensure this path matches where you store the file -->
             <img src="assets/ai-council-logo.png" alt="The AI Council Logo">
         </div>
         <div class="header-content">
@@ -187,14 +198,12 @@
         </div>
     </header>
 
-    <div class="filters">
-        <button class="filter-btn active" data-filter="all">All Signals</button>
-        <button class="filter-btn" data-filter="csharp">C# / .NET</button>
-        <button class="filter-btn" data-filter="php">PHP</button>
-        <button class="filter-btn" data-filter="ai">AI / LLM</button>
-        <button class="filter-btn" data-filter="cloud">Cloud / Infra</button>
-        <button class="filter-btn" data-filter="soc2">SOC2 / Compliance</button>
-    </div>
+    <nav class="tabs" role="tablist">
+        <button class="tab-btn active" data-tab="all" role="tab" aria-selected="true">All Signals</button>
+        <button class="tab-btn" data-tab="cve" role="tab" aria-selected="false">CVEs & Patches</button>
+        <button class="tab-btn" data-tab="ai" role="tab" aria-selected="false">AI Intelligence</button>
+        <button class="tab-btn" data-tab="cloud" role="tab" aria-selected="false">Cloud & Infra</button>
+    </nav>
 
     <ul class="threat-list" id="threat-feed">
         <li class="empty-state">Loading threat intelligence...</li>
@@ -206,13 +215,13 @@
     </footer>
 
     <script>
-        // Tag mapping based on sentinel.py RELEVANT_KEYWORDS
+        // Enhanced Tag Mapping for Tabs
         const TAG_MAP = {
             'csharp': ['csharp', '.net', 'asp.net', 'iis'],
             'php': ['php', 'apache mod_php'],
-            'ai': ['ai', 'llm', 'agent', 'prompt injection', 'jailbreak', 'model release'],
-            'cloud': ['cloud', 'aws', 'azure', 'gcp', 'kubernetes', 'container', 'iam'],
-            'soc2': ['soc2', 'compliance', 'audit', 'cisa']
+            'ai': ['ai', 'llm', 'agent', 'prompt injection', 'jailbreak', 'model release', 'claude', 'chatgpt', 'gemini', 'qwen', 'mistral'],
+            'cloud': ['cloud', 'aws', 'azure', 'gcp', 'kubernetes', 'container', 'iam', 'bedrock', 'agentcore'],
+            'soc2': ['soc2', 'compliance', 'audit', 'cisa', 'kev', 'vulnerability', 'cve', 'exploit', 'patch', 'rce', 'zero-day']
         };
 
         let allThreats = [];
@@ -239,33 +248,33 @@
         }
 
         function getTags(threat) {
-            const tags = [];
+            const tags = new Set(['general']);
             const lowerTitle = threat.title.toLowerCase();
             
             for (const [category, keywords] of Object.entries(TAG_MAP)) {
                 if (keywords.some(kw => lowerTitle.includes(kw))) {
-                    tags.push(category);
+                    tags.add(category);
                 }
             }
-            return tags.length > 0 ? tags : ['general'];
+            return Array.from(tags);
         }
 
         function renderThreats(threats) {
             const container = document.getElementById('threat-feed');
             
             if (threats.length === 0) {
-                container.innerHTML = '<li class="empty-state">No relevant threats found for current filter.</li>';
+                container.innerHTML = '<li class="empty-state">No relevant threats found for current view.</li>';
                 return;
             }
 
             container.innerHTML = threats.map(t => {
                 const tags = getTags(t);
-                const tagBadges = tags.map(tag => 
+                const tagBadges = tags.filter(tag => tag !== 'general').map(tag => 
                     `<span class="source-badge" style="margin-left:0.5rem;font-size:0.65rem;text-transform:uppercase;">${tag}</span>`
                 ).join('');
 
                 return `
-                <li class="threat-item" data-tags="${tags.join(',')}">
+                <li class="threat-item">
                     <div class="threat-meta">
                         <span class="source-badge">${t.source}</span>
                         ${tagBadges}
@@ -277,25 +286,37 @@
             }).join('');
         }
 
-        // Filter Logic
-        document.querySelectorAll('.filter-btn').forEach(btn => {
+        // Tab Logic
+        document.querySelectorAll('.tab-btn').forEach(btn => {
             btn.addEventListener('click', (e) => {
-                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                // Update active state
+                document.querySelectorAll('.tab-btn').forEach(b => {
+                    b.classList.remove('active');
+                    b.setAttribute('aria-selected', 'false');
+                });
                 e.target.classList.add('active');
+                e.target.setAttribute('aria-selected', 'true');
                 
-                const filter = e.target.dataset.filter;
-                if (filter === 'all') {
-                    renderThreats(allThreats);
-                } else {
-                    const filtered = allThreats.filter(t => getTags(t).includes(filter));
-                    renderThreats(filtered);
+                const tab = e.target.dataset.tab;
+                let filtered = allThreats;
+
+                if (tab === 'cve') {
+                    filtered = allThreats.filter(t => {
+                        const tags = getTags(t);
+                        return tags.includes('soc2') || t.title.toLowerCase().includes('cve') || t.title.toLowerCase().includes('patch');
+                    });
+                } else if (tab === 'ai') {
+                    filtered = allThreats.filter(t => getTags(t).includes('ai'));
+                } else if (tab === 'cloud') {
+                    filtered = allThreats.filter(t => getTags(t).includes('cloud'));
                 }
+
+                renderThreats(filtered);
             });
         });
 
         // Initialize
         loadThreats();
-        // Auto-refresh every 5 minutes
         setInterval(loadThreats, 300000);
     </script>
 </body>
