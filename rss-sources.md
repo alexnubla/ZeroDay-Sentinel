@@ -4,32 +4,56 @@ These are the sources the fetcher checks during each digest run.
 
 ---
 
-## Cybersecurity — Primary
+## General Cybersecurity & Threat Intelligence — Primary
 
 - The Hacker News — https://feeds.feedburner.com/TheHackersNews
 - BleepingComputer — https://www.bleepingcomputer.com/feed/
 - Krebs on Security — https://krebsonsecurity.com/feed/
 - Dark Reading — https://www.darkreading.com/rss.xml
+- Unit 42 Palo Alto Networks - https://unit42.paloaltonetworks.com/feed/
+- Securelist (Kaspersky) - https://securelist.com/feed/
 - The Record (Recorded Future) — https://therecord.media/feed
+- Flashpoint Intel - https://flashpoint.io/blog/category/intelligence/feed/
+- Flashpoint — https://flashpoint.io/feed/
 - SecurityWeek — https://feeds.feedburner.com/securityweek
+
+## Government, Compliance & SOC2
+
+- CISA Known Exploited Vulnerabilities (KEV) - https://www.cisa.gov/known-exploited-vulnerabilities-catalog/rss.xml
+- CISA Alerts — https://www.cisa.gov/cybersecurity-advisories/all.xml
+- NVD (National Vulnerability Database) - https://nvd.nist.gov/feeds/xml/cve/misc/nvd-rss-analyzed.xml
+- FBI Flash Alerts - https://www.fbi.gov/news/stories/rss.xml
+- OWASP Top 10 for LLMs - https://owasp.org/www-project-top-10-for-large-language-model-applications/feed/
+
+## Cloud & Infrastructure (Azure/AWS/GCP)
+
+- Microsoft Security Response Center (MSRC) - https://msrc.microsoft.com/blog/feed
+- AWS Security Blog - https://aws.amazon.com/blogs/security/feed/
+- AWS News Blog — https://aws.amazon.com/blogs/aws/feed/
+- Google Cloud Security — https://cloudblog.withgoogle.com/products/identity-security/rss/
+- Google Cloud Threat Intelligence - https://cloud.google.com/blog/topics/threat-intelligence/feed
+
+## Developer, Supply Chain & Language Specific
+
+- Snyk Vulnerability DB - https://snyk.io/vuln/feed/
+- OpenSSF Blog - https://openssf.org/blog/feed/
+- GitHub Security Advisories - https://github.blog/category/security/advisories/feed/
+- Hugging Face Security - https://huggingface.co/blog/security/feed
+- Hugging Face Blog — https://huggingface.co/blog/feed.xml
 
 ## Cybersecurity — Research & Threat Intel
 
 - SentinelOne Labs — https://www.sentinelone.com/feed/
 - Cisco Talos — https://blog.talosintelligence.com/rss/
-- Unit 42 (Palo Alto) — https://unit42.paloaltonetworks.com/feed/
-- Flashpoint — https://flashpoint.io/feed/
 - PortSwigger Research — https://portswigger.net/research/rss
 - Trail of Bits — https://blog.trailofbits.com/feed/
 - Google Project Zero — https://projectzero.google/feed.xml
-- Securelist (Kaspersky GReAT) — https://securelist.com/feed/
 
 ## AI — Labs & Model Launches
 
 - OpenAI Blog — https://openai.com/blog/rss.xml
 - Google DeepMind — https://deepmind.google/blog/rss.xml
 - Google AI Blog — https://blog.google/technology/ai/rss/
-- Hugging Face Blog — https://huggingface.co/blog/feed.xml
 
 > **No RSS available:** Anthropic, Meta AI, DeepSeek, Zhipu/GLM, Alibaba Qwen.
 > These are covered via Twitter/X feeds below and TechCrunch AI.
@@ -67,19 +91,9 @@ RSS.app.
 - @ProjectDiscovery — nuclei, security tooling
 - @PortSwigger — web security research
 
-## Cloud Security & Infrastructure
-
-- AWS Security Blog — https://aws.amazon.com/blogs/security/feed/
-- AWS News Blog — https://aws.amazon.com/blogs/aws/feed/
-- Google Cloud Security — https://cloudblog.withgoogle.com/products/identity-security/rss/
-
 > **No RSS available:** Wiz, Datadog, Upwind, Orca, Sysdig, Aqua Security,
 > Azure/MSRC. Most cloud security vendors don't publish RSS feeds.
 > Their news typically surfaces via the Primary cybersec feeds above.
-
-## Government / Advisory
-
-- CISA Alerts — https://www.cisa.gov/cybersecurity-advisories/all.xml
 
 
 ---
