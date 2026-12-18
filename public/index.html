@@ -39,12 +39,11 @@
             color: var(--text-color);
             font-family: var(--font-main);
             line-height: 1.6;
-            max-width: 960px; /* Wider to accommodate sidebar */
+            max-width: 960px;
             margin: 0 auto;
             padding: 2rem 1.5rem;
         }
 
-        /* Header & Logo Styling */
         header { 
             margin-bottom: 2rem; 
             border-bottom: 1px solid var(--border-color); 
@@ -72,7 +71,6 @@
         h1 { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 0.25rem; }
         .subtitle { font-size: 0.9rem; color: var(--meta-color); font-family: var(--font-mono); }
 
-        /* Layout Grid */
         .content-grid {
             display: grid;
             grid-template-columns: 1fr var(--sidebar-width);
@@ -80,7 +78,6 @@
             align-items: start;
         }
 
-        /* Tab Navigation */
         .tabs {
             display: flex;
             gap: 0.25rem;
@@ -98,7 +95,6 @@
         .tab-btn:hover { color: var(--text-color); }
         .tab-btn.active { color: var(--tab-active-text); background: var(--tab-active-bg); border-radius: 6px 6px 0 0; font-weight: 600; }
 
-        /* Sidebar Tags */
         .sidebar { position: sticky; top: 2rem; }
         .sidebar-title { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--meta-color); margin-bottom: 1rem; font-weight: 600; }
         
@@ -107,13 +103,12 @@
             background: var(--border-color); color: var(--meta-color);
             padding: 0.25rem 0.75rem; border-radius: 999px; font-size: 0.75rem;
             cursor: pointer; transition: all 0.2s ease; border: 1px solid transparent;
-            font-family: var(--font-mono);
+            font-family: var(--font-mono); user-select: none;
         }
         .tag-pill:hover { border-color: var(--text-color); color: var(--text-color); }
         .tag-pill.active { background: var(--text-color); color: var(--bg-color); }
         .tag-count { opacity: 0.7; margin-left: 0.25rem; }
 
-        /* Threat Feed */
         .threat-list { list-style: none; }
         .threat-item { padding: 1.25rem 0; border-bottom: 1px solid var(--border-color); animation: fadeIn 0.3s ease-in; }
         .threat-item:last-child { border-bottom: none; }
@@ -127,7 +122,6 @@
         footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--border-color); font-size: 0.75rem; color: var(--meta-color); text-align: center; }
         @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
 
-        /* Mobile Responsiveness */
         @media (max-width: 768px) {
             .content-grid { grid-template-columns: 1fr; }
             .sidebar { position: static; order: -1; margin-bottom: 2rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1.5rem; }
@@ -163,9 +157,7 @@
 
         <aside class="sidebar">
             <div class="sidebar-title">Trending Tags</div>
-            <div class="tag-cloud" id="tag-cloud">
-                <!-- Tags injected via JS -->
-            </div>
+            <div class="tag-cloud" id="tag-cloud"></div>
         </aside>
     </div>
 
@@ -187,6 +179,30 @@
         let activeTab = 'all';
         let activeTag = null;
 
+        // Parse URL hash on load to restore state
+        function parseHash() {
+            const params = new URLSearchParams(window.location.hash.slice(1));
+            activeTab = params.get('tab') || 'all';
+            activeTag = params.get('tag') || null;
+            
+            // Validate tab value
+            if (!['all', 'cve', 'ai', 'cloud'].includes(activeTab)) {
+                activeTab = 'all';
+            }
+        }
+
+        // Update URL hash without page reload
+        function updateHash() {
+            const params = new URLSearchParams();
+            if (activeTab !== 'all') params.set('tab', activeTab);
+            if (activeTag) params.set('tag', activeTag);
+            
+            const newHash = params.toString() ? '#' + params.toString() : '';
+            if (window.location.hash.slice(1) !== params.toString()) {
+                window.history.replaceState(null, '', newHash || window.location.pathname);
+            }
+        }
+
         async function loadThreats() {
             try {
                 const response = await fetch('data/threats.json');
@@ -201,6 +217,7 @@
                     });
                     
                 renderSidebar();
+                syncUIWithState();
                 applyFilters();
             } catch (error) {
                 document.getElementById('threat-feed').innerHTML = 
@@ -231,7 +248,7 @@
 
             const sortedTags = Object.entries(tagCounts)
                 .sort((a, b) => b[1] - a[1])
-                .slice(0, 15); // Top 15 tags
+                .slice(0, 15);
 
             const container = document.getElementById('tag-cloud');
             container.innerHTML = sortedTags.map(([tag, count]) => `
@@ -240,25 +257,38 @@
                 </span>
             `).join('');
 
-            // Re-attach click listeners
             container.querySelectorAll('.tag-pill').forEach(pill => {
                 pill.addEventListener('click', () => {
                     const tag = pill.dataset.tag;
-                    activeTag = activeTag === tag ? null : tag; // Toggle off if clicked again
-                    renderSidebar(); // Re-render to update active state
+                    activeTag = activeTag === tag ? null : tag;
+                    updateHash();
+                    syncUIWithState();
                     applyFilters();
                 });
             });
         }
 
+        function syncUIWithState() {
+            // Sync tabs
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                const isActive = btn.dataset.tab === activeTab;
+                btn.classList.toggle('active', isActive);
+                btn.setAttribute('aria-selected', isActive.toString());
+            });
+            
+            // Re-render sidebar to update active tag styling
+            renderSidebar();
+        }
+
         function applyFilters() {
             let filtered = allThreats;
 
-            // Apply Tab Filter
             if (activeTab === 'cve') {
                 filtered = filtered.filter(t => {
                     const tags = getTags(t);
-                    return tags.includes('vulnerability') || t.title.toLowerCase().includes('cve') || t.title.toLowerCase().includes('patch');
+                    return tags.includes('vulnerability') || 
+                           t.title.toLowerCase().includes('cve') || 
+                           t.title.toLowerCase().includes('patch');
                 });
             } else if (activeTab === 'ai') {
                 filtered = filtered.filter(t => getTags(t).includes('ai'));
@@ -266,7 +296,6 @@
                 filtered = filtered.filter(t => getTags(t).includes('cloud'));
             }
 
-            // Apply Tag Filter
             if (activeTag) {
                 filtered = filtered.filter(t => getTags(t).includes(activeTag));
             }
@@ -300,17 +329,26 @@
             }).join('');
         }
 
-        // Tab Logic
+        // Tab click handlers
         document.querySelectorAll('.tab-btn').forEach(btn => {
             btn.addEventListener('click', (e) => {
-                document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-                e.target.classList.add('active');
                 activeTab = e.target.dataset.tab;
+                activeTag = null; // Reset tag when changing tabs
+                updateHash();
+                syncUIWithState();
                 applyFilters();
             });
         });
 
+        // Handle browser back/forward navigation
+        window.addEventListener('hashchange', () => {
+            parseHash();
+            syncUIWithState();
+            applyFilters();
+        });
+
         // Initialize
+        parseHash();
         loadThreats();
         setInterval(loadThreats, 300000);
     </script>
