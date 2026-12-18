@@ -62,7 +62,7 @@ def is_relevant(title):
         return False
     return any(kw in lower_title for kw in RELEVANT_KEYWORDS)
 
-def fetch_new_items(feeds, hours=168):
+def fetch_new_items(feeds, hours=24):
     """Scans feeds for relevant items within the specified timeframe."""
     new_items = []
     cutoff_time = datetime.now() - timedelta(hours=hours)
@@ -123,11 +123,8 @@ if __name__ == "__main__":
     links = get_rss_links()
     print(f"📡 Monitoring {len(links)} sources from rss-sources.md")
     
-    # FORCED TEST MODE: Uncomment below to verify SMTP works regardless of news
-    # threats = [{'title': 'TEST: SMTP Working', 'link': 'https://github.com/alexnubla/ZeroDay-Sentinel', 'source': 'InfoSend IT'}]
-    
-    # PRODUCTION MODE: Scan last 7 days (168h) for POC validation
-    threats = fetch_new_items(links, hours=168) 
+    # PRODUCTION MODE: Scan last 24 hours for daily intelligence
+    threats = fetch_new_items(links, hours=24) 
     
     if threats:
         print(f"🚨 Found {len(threats)} relevant threats:")
@@ -135,4 +132,4 @@ if __name__ == "__main__":
             print(f"- [{t['source']}] {t['title']}")
         send_email(threats)
     else:
-        print("✅ No new high-priority threats found in the scan window.")
+        print("✅ No new high-priority threats found in the last 24h.")
