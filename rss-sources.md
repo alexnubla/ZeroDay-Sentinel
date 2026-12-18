@@ -48,6 +48,15 @@ These are the sources the fetcher checks during each digest run.
 - Trail of Bits — https://blog.trailofbits.com/feed/
 - Google Project Zero — https://projectzero.google/feed.xml
 
+## CVE & Patch Tracking
+
+- MITRE CVE - https://cve.mitre.org/data/downloads/allitems.xml
+- OpenCVE - https://www.opencve.io/feed.xml
+- Apache Security Announcements - https://blogs.apache.org/security/feed/
+- Oracle Critical Patch Update - https://blogs.oracle.com/security/feed/
+- Cisco Security Advisories - https://tools.cisco.com/security/center/rss/CiscoSecurityAdvisory.xml
+- OSV.dev (Open Source Vulnerabilities) - https://osv.dev/feed/all.json
+
 ## AI — Labs & Model Launches
 
 - OpenAI Blog — https://openai.com/blog/rss.xml
