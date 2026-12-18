@@ -7,19 +7,21 @@ from email.mime.text import MIMEText
 from email.mime.multipart import MIMEMultipart
 from datetime import datetime, timedelta
 
-# Configuration
-REPO_OWNER = "alex-nubla" 
+# ==============================================================================
+# CONFIGURATION
+# ==============================================================================
+REPO_OWNER = "alexnubla" 
 REPO_NAME = "ZeroDay-Sentinel"
 GITHUB_RAW_URL = f"https://raw.githubusercontent.com/{REPO_OWNER}/{REPO_NAME}/main/rss-sources.md"
 
-# Email Configuration (Loaded from Environment Variables/Secrets)
-SMTP_SERVER = os.getenv("SMTP_SERVER", "smtp.office365.com") # Default to Office 365
+# Email Configuration (Loaded from GitHub Secrets)
+SMTP_SERVER = os.getenv("SMTP_SERVER", "smtp.gmail.com")
 SMTP_PORT = int(os.getenv("SMTP_PORT", "587"))
 SENDER_EMAIL = os.getenv("SENDER_EMAIL", "")
 SENDER_PASSWORD = os.getenv("SENDER_PASSWORD", "")
-RECIPIENT_EMAILS = os.getenv("RECIPIENT_EMAILS", "").split(",")
+RECIPIENT_EMAILS = [e.strip() for e in os.getenv("RECIPIENT_EMAILS", "").split(",") if e.strip()]
 
-# 1. RELEVANT Keywords (The "Signal")
+# Signal vs Noise Keywords (Derived from rss-sources.md)
 RELEVANT_KEYWORDS = [
     'cve', 'exploit', 'zero-day', 'ai', 'llm', 'cloud', 'breach', 
     'supply chain', 'npm', 'pypi', 'container', 'kubernetes', 
@@ -28,30 +30,40 @@ RELEVANT_KEYWORDS = [
     'csharp', '.net', 'php', 'soc2', 'compliance'
 ]
 
-# 2. SKIPPABLE Keywords (The "Noise")
 SKIP_KEYWORDS = [
     'phishing kit', 'career', 'recruitment', 'opinion', 'marketing',
     'cost optimization', 'generic enterprise', 'ransomware victim'
 ]
 
+# ==============================================================================
+# CORE LOGIC
+# ==============================================================================
 def get_rss_links():
+    """Fetches rss-sources.md and extracts valid RSS/Atom URLs."""
     try:
         response = requests.get(GITHUB_RAW_URL, timeout=10)
         if response.status_code != 200:
             return []
-        urls = re.findall(r'(https?://[^\s]+(?:\.xml|\.rss|/feed))', response.text)
-        return list(set(urls))
+        
+        # Robust regex matching Feedburner, /feed, .xml, .rss, /atom paths
+        urls = re.findall(
+            r'(https?://[^\s\)]+(?:\.xml|\.rss|/feed/?|/atom/?|/TheHackersNews))', 
+            response.text
+        )
+        return list(set([u.rstrip('/') for u in urls]))
     except Exception as e:
-        print(f"Error fetching source list: {e}")
+        print(f"❌ Error fetching source list: {e}")
         return []
 
 def is_relevant(title):
+    """Filters items based on Relevant vs Skippable criteria."""
     lower_title = title.lower()
     if any(kw in lower_title for kw in SKIP_KEYWORDS):
         return False
     return any(kw in lower_title for kw in RELEVANT_KEYWORDS)
 
-def fetch_new_items(feeds, hours=24):
+def fetch_new_items(feeds, hours=168):
+    """Scans feeds for relevant items within the specified timeframe."""
     new_items = []
     cutoff_time = datetime.now() - timedelta(hours=hours)
     
@@ -61,20 +73,20 @@ def fetch_new_items(feeds, hours=24):
             for entry in feed.entries:
                 if hasattr(entry, 'published_parsed') and entry.published_parsed:
                     item_date = datetime(*entry.published_parsed[:6])
-                    if item_date > cutoff_time:
-                        if is_relevant(entry.title):
-                            new_items.append({
-                                'title': entry.title,
-                                'link': entry.link,
-                                'source': feed.feed.title if hasattr(feed.feed, 'title') else url
-                            })
+                    if item_date > cutoff_time and is_relevant(entry.title):
+                        new_items.append({
+                            'title': entry.title,
+                            'link': entry.link,
+                            'source': feed.feed.title if hasattr(feed.feed, 'title') else url
+                        })
         except Exception:
             continue
     return new_items
 
 def send_email(threats):
-    if not SENDER_EMAIL or not RECIPIENT_EMAILS[0]:
-        print("⚠️ Email credentials not configured. Skipping email.")
+    """Formats and sends the threat digest via SMTP."""
+    if not SENDER_EMAIL or not RECIPIENT_EMAILS:
+        print("⚠️ Email credentials missing. Skipping send.")
         return
 
     msg = MIMEMultipart('alternative')
@@ -84,15 +96,14 @@ def send_email(threats):
 
     html_body = "<html><body style='font-family: sans-serif;'>"
     html_body += "<h2 style='color: #d9534f;'>Daily Threat Intelligence Summary</h2>"
-    html_body += f"<p>Found <strong>{len(threats)}</strong> relevant items in the last 24 hours:</p><ul>"
+    html_body += f"<p>Found <strong>{len(threats)}</strong> relevant items:</p><ul>"
     
     for t in threats:
         html_body += f"<li style='margin-bottom: 10px;'><strong>[{t['source']}]</strong> <a href='{t['link']}' style='color: #337ab7;'>{t['title']}</a></li>"
         
-    html_body += "</ul><hr><p style='font-size: 12px; color: #777;'><em>Generated by InfoSend ZeroDay-Sentinel | Automated Security Monitoring</em></p></body></html>"
+    html_body += "</ul><hr><p style='font-size: 12px; color: #777;'><em>Generated by InfoSend ZeroDay-Sentinel</em></p></body></html>"
     
-    part = MIMEText(html_body, 'html')
-    msg.attach(part)
+    msg.attach(MIMEText(html_body, 'html'))
 
     try:
         server = smtplib.SMTP(SMTP_SERVER, SMTP_PORT)
@@ -104,12 +115,19 @@ def send_email(threats):
     except Exception as e:
         print(f"❌ Failed to send email: {e}")
 
+# ==============================================================================
+# EXECUTION
+# ==============================================================================
 if __name__ == "__main__":
     print("🕵️ ZeroDay-Sentinel: Scanning global signals...")
     links = get_rss_links()
     print(f"📡 Monitoring {len(links)} sources from rss-sources.md")
     
-    threats = fetch_new_items(links)
+    # FORCED TEST MODE: Uncomment below to verify SMTP works regardless of news
+    # threats = [{'title': 'TEST: SMTP Working', 'link': 'https://github.com/alexnubla/ZeroDay-Sentinel', 'source': 'InfoSend IT'}]
+    
+    # PRODUCTION MODE: Scan last 7 days (168h) for POC validation
+    threats = fetch_new_items(links, hours=168) 
     
     if threats:
         print(f"🚨 Found {len(threats)} relevant threats:")
@@ -117,4 +135,4 @@ if __name__ == "__main__":
             print(f"- [{t['source']}] {t['title']}")
         send_email(threats)
     else:
-        print("✅ No new high-priority threats found in the last 24h.")
+        print("✅ No new high-priority threats found in the scan window.")
