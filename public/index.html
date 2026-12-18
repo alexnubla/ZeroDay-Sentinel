@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZeroDay Sentinel | InfoSend Threat Intelligence</title>
+    <style>
+        :root {
+            --bg-color: #ffffff;
+            --text-color: #1a1a1a;
+            --accent-color: #d9534f;
+            --link-color: #0066cc;
+            --border-color: #eaeaea;
+            --meta-color: #666666;
+            --font-main: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg-color: #0d1117;
+                --text-color: #c9d1d9;
+                --accent-color: #ff7b72;
+                --link-color: #58a6ff;
+                --border-color: #30363d;
+                --meta-color: #8b949e;
+            }
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: var(--font-main);
+            line-height: 1.6;
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+
+        header { margin-bottom: 2rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1rem; }
+        
+        h1 { 
+            font-size: 1.5rem; 
+            font-weight: 700; 
+            letter-spacing: -0.02em; 
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle { 
+            font-size: 0.9rem; 
+            color: var(--meta-color); 
+            font-family: var(--font-mono);
+        }
+
+        /* Filter Controls */
+        .filters {
+            display: flex;
+            gap: 0.5rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            background: transparent;
+            border: 1px solid var(--border-color);
+            color: var(--meta-color);
+            padding: 0.25rem 0.75rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-family: var(--font-mono);
+        }
+
+        .filter-btn:hover { border-color: var(--text-color); color: var(--text-color); }
+        .filter-btn.active { 
+            background: var(--text-color); 
+            color: var(--bg-color); 
+            border-color: var(--text-color); 
+        }
+
+        /* Threat Feed */
+        .threat-list { list-style: none; }
+        
+        .threat-item {
+            padding: 1.25rem 0;
+            border-bottom: 1px solid var(--border-color);
+            animation: fadeIn 0.3s ease-in;
+        }
+
+        .threat-item:last-child { border-bottom: none; }
+
+        .threat-meta {
+            font-size: 0.75rem;
+            color: var(--meta-color);
+            font-family: var(--font-mono);
+            margin-bottom: 0.25rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .source-badge {
+            background: var(--border-color);
+            padding: 0.1rem 0.4rem;
+            border-radius: 3px;
+            font-weight: 600;
+        }
+
+        .threat-title {
+            font-size: 1.05rem;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+
+        .threat-title a {
+            color: var(--link-color);
+            text-decoration: none;
+        }
+
+        .threat-title a:hover { text-decoration: underline; }
+
+        .empty-state {
+            text-align: center;
+            padding: 3rem 0;
+            color: var(--meta-color);
+            font-style: italic;
+        }
+
+        footer {
+            margin-top: 3rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--border-color);
+            font-size: 0.75rem;
+            color: var(--meta-color);
+            text-align: center;
+        }
+
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🕵️ ZeroDay Sentinel</h1>
+        <div class="subtitle">Automated Threat Intelligence • Updated <span id="last-updated">Loading...</span></div>
+    </header>
+
+    <div class="filters">
+        <button class="filter-btn active" data-filter="all">All Signals</button>
+        <button class="filter-btn" data-filter="csharp">C# / .NET</button>
+        <button class="filter-btn" data-filter="php">PHP</button>
+        <button class="filter-btn" data-filter="ai">AI / LLM</button>
+        <button class="filter-btn" data-filter="cloud">Cloud / Infra</button>
+        <button class="filter-btn" data-filter="soc2">SOC2 / Compliance</button>
+    </div>
+
+    <ul class="threat-list" id="threat-feed">
+        <li class="empty-state">Loading threat intelligence...</li>
+    </ul>
+
+    <footer>
+        Generated by InfoSend IT Modernization Initiative • Platform Engineering Pillar<br>
+        Aggregates publicly available signals. Not an official advisory.
+    </footer>
+
+    <script>
+        // Tag mapping based on sentinel.py RELEVANT_KEYWORDS
+        const TAG_MAP = {
+            'csharp': ['csharp', '.net', 'asp.net', 'iis'],
+            'php': ['php', 'apache mod_php'],
+            'ai': ['ai', 'llm', 'agent', 'prompt injection', 'jailbreak', 'model release'],
+            'cloud': ['cloud', 'aws', 'azure', 'gcp', 'kubernetes', 'container', 'iam'],
+            'soc2': ['soc2', 'compliance', 'audit', 'cisa']
+        };
+
+        let allThreats = [];
+
+        async function loadThreats() {
+            try {
+                const response = await fetch('data/threats.json');
+                if (!response.ok) throw new Error('Failed to load data');
+                
+                const data = await response.json();
+                allThreats = data.relevant_threats || [];
+                
+                document.getElementById('last-updated').textContent = 
+                    new Date(data.last_updated).toLocaleDateString(undefined, { 
+                        year: 'numeric', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' 
+                    });
+                    
+                renderThreats(allThreats);
+            } catch (error) {
+                document.getElementById('threat-feed').innerHTML = 
+                    `<li class="empty-state">⚠️ Unable to load threat data. Check back later.</li>`;
+                console.error(error);
+            }
+        }
+
+        function getTags(threat) {
+            const tags = [];
+            const lowerTitle = threat.title.toLowerCase();
+            
+            for (const [category, keywords] of Object.entries(TAG_MAP)) {
+                if (keywords.some(kw => lowerTitle.includes(kw))) {
+                    tags.push(category);
+                }
+            }
+            return tags.length > 0 ? tags : ['general'];
+        }
+
+        function renderThreats(threats) {
+            const container = document.getElementById('threat-feed');
+            
+            if (threats.length === 0) {
+                container.innerHTML = '<li class="empty-state">No relevant threats found for current filter.</li>';
+                return;
+            }
+
+            container.innerHTML = threats.map(t => {
+                const tags = getTags(t);
+                const tagBadges = tags.map(tag => 
+                    `<span class="source-badge" style="margin-left:0.5rem;font-size:0.65rem;text-transform:uppercase;">${tag}</span>`
+                ).join('');
+
+                return `
+                <li class="threat-item" data-tags="${tags.join(',')}">
+                    <div class="threat-meta">
+                        <span class="source-badge">${t.source}</span>
+                        ${tagBadges}
+                    </div>
+                    <div class="threat-title">
+                        <a href="${t.link}" target="_blank" rel="noopener noreferrer">${t.title}</a>
+                    </div>
+                </li>`;
+            }).join('');
+        }
+
+        // Filter Logic
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                e.target.classList.add('active');
+                
+                const filter = e.target.dataset.filter;
+                if (filter === 'all') {
+                    renderThreats(allThreats);
+                } else {
+                    const filtered = allThreats.filter(t => getTags(t).includes(filter));
+                    renderThreats(filtered);
+                }
+            });
+        });
+
+        // Initialize
+        loadThreats();
+        // Auto-refresh every 5 minutes
+        setInterval(loadThreats, 300000);
+    </script>
+</body>
+</html>
