@@ -60,9 +60,13 @@ These are the sources the fetcher checks during each digest run.
 ## AI — News & Analysis
 
 - TechCrunch AI — https://techcrunch.com/category/artificial-intelligence/feed/
-- Simon Willison — https://simonwillison.net/atom/everything/
-- Lilian Weng (OpenAI) — https://lilianweng.github.io/index.xml
 - The Verge AI — https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
+- MIT Technology Review (AI Topic) - https://www.technologyreview.com/topic/artificial-intelligence/feed/
+- VentureBeat AI - https://venturebeat.com/category/ai/feed/
+- The Decoder (English) - https://the-decoder.com/feed/
+- arXiv CS.AI - http://export.arxiv.org/rss/cs.AI
+- Papers With Code (Trending) - https://paperswithcode.com/rss
+- Hugging Face Daily Papers - https://huggingface.co/papers/rss
 
 ## Twitter / X (manual — automation blocked)
 
