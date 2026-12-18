@@ -14,6 +14,7 @@
             --meta-color: #666666;
             --tab-active-bg: #0d1117;
             --tab-active-text: #ffffff;
+            --sidebar-width: 240px;
             --font-main: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
         }
@@ -38,12 +39,11 @@
             color: var(--text-color);
             font-family: var(--font-main);
             line-height: 1.6;
-            max-width: 720px;
+            max-width: 960px;
             margin: 0 auto;
             padding: 2rem 1.5rem;
         }
 
-        /* Header & Logo Styling */
         header { 
             margin-bottom: 2rem; 
             border-bottom: 1px solid var(--border-color); 
@@ -65,28 +65,19 @@
             justify-content: center;
         }
 
-        .logo-container img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
+        .logo-container img { width: 100%; height: 100%; object-fit: cover; }
         .header-content { flex-grow: 1; }
         
-        h1 { 
-            font-size: 1.5rem; 
-            font-weight: 700; 
-            letter-spacing: -0.02em; 
-            margin-bottom: 0.25rem;
+        h1 { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 0.25rem; }
+        .subtitle { font-size: 0.9rem; color: var(--meta-color); font-family: var(--font-mono); }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr var(--sidebar-width);
+            gap: 2rem;
+            align-items: start;
         }
 
-        .subtitle { 
-            font-size: 0.9rem; 
-            color: var(--meta-color); 
-            font-family: var(--font-mono);
-        }
-
-        /* Tab Navigation */
         .tabs {
             display: flex;
             gap: 0.25rem;
@@ -97,93 +88,45 @@
         }
 
         .tab-btn {
-            background: transparent;
-            border: none;
-            color: var(--meta-color);
-            padding: 0.75rem 1.25rem;
-            font-size: 0.85rem;
-            cursor: pointer;
-            transition: all 0.2s ease;
-            font-family: var(--font-mono);
-            white-space: nowrap;
-            position: relative;
+            background: transparent; border: none; color: var(--meta-color);
+            padding: 0.75rem 1.25rem; font-size: 0.85rem; cursor: pointer;
+            transition: all 0.2s ease; font-family: var(--font-mono); white-space: nowrap;
         }
-
         .tab-btn:hover { color: var(--text-color); }
-        
-        .tab-btn.active { 
-            color: var(--tab-active-text);
-            background: var(--tab-active-bg);
-            border-radius: 6px 6px 0 0;
-            font-weight: 600;
-        }
+        .tab-btn.active { color: var(--tab-active-text); background: var(--tab-active-bg); border-radius: 6px 6px 0 0; font-weight: 600; }
 
-        /* Threat Feed */
+        .sidebar { position: sticky; top: 2rem; }
+        .sidebar-title { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--meta-color); margin-bottom: 1rem; font-weight: 600; }
+        
+        .tag-cloud { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+        .tag-pill {
+            background: var(--border-color); color: var(--meta-color);
+            padding: 0.25rem 0.75rem; border-radius: 999px; font-size: 0.75rem;
+            cursor: pointer; transition: all 0.2s ease; border: 1px solid transparent;
+            font-family: var(--font-mono); user-select: none;
+        }
+        .tag-pill:hover { border-color: var(--text-color); color: var(--text-color); }
+        .tag-pill.active { background: var(--text-color); color: var(--bg-color); }
+        .tag-count { opacity: 0.7; margin-left: 0.25rem; }
+
         .threat-list { list-style: none; }
-        
-        .threat-item {
-            padding: 1.25rem 0;
-            border-bottom: 1px solid var(--border-color);
-            animation: fadeIn 0.3s ease-in;
-        }
-
+        .threat-item { padding: 1.25rem 0; border-bottom: 1px solid var(--border-color); animation: fadeIn 0.3s ease-in; }
         .threat-item:last-child { border-bottom: none; }
-
-        .threat-meta {
-            font-size: 0.75rem;
-            color: var(--meta-color);
-            font-family: var(--font-mono);
-            margin-bottom: 0.25rem;
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-            flex-wrap: wrap;
-        }
-
-        .source-badge {
-            background: var(--border-color);
-            padding: 0.1rem 0.4rem;
-            border-radius: 3px;
-            font-weight: 600;
-        }
-
-        .threat-title {
-            font-size: 1.05rem;
-            font-weight: 500;
-            margin-bottom: 0.5rem;
-        }
-
-        .threat-title a {
-            color: var(--link-color);
-            text-decoration: none;
-        }
-
+        .threat-meta { font-size: 0.75rem; color: var(--meta-color); font-family: var(--font-mono); margin-bottom: 0.25rem; display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+        .source-badge { background: var(--border-color); padding: 0.1rem 0.4rem; border-radius: 3px; font-weight: 600; }
+        .threat-title { font-size: 1.05rem; font-weight: 500; margin-bottom: 0.5rem; }
+        .threat-title a { color: var(--link-color); text-decoration: none; }
         .threat-title a:hover { text-decoration: underline; }
+        .empty-state { text-align: center; padding: 3rem 0; color: var(--meta-color); font-style: italic; }
 
-        .empty-state {
-            text-align: center;
-            padding: 3rem 0;
-            color: var(--meta-color);
-            font-style: italic;
-        }
-
-        footer {
-            margin-top: 3rem;
-            padding-top: 1rem;
-            border-top: 1px solid var(--border-color);
-            font-size: 0.75rem;
-            color: var(--meta-color);
-            text-align: center;
-        }
-
+        footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--border-color); font-size: 0.75rem; color: var(--meta-color); text-align: center; }
         @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
 
-        /* Mobile Responsiveness */
-        @media (max-width: 480px) {
+        @media (max-width: 768px) {
+            .content-grid { grid-template-columns: 1fr; }
+            .sidebar { position: static; order: -1; margin-bottom: 2rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1.5rem; }
             header { flex-direction: column; text-align: center; gap: 0.75rem; }
             .logo-container { width: 56px; height: 56px; }
-            .tabs { gap: 0; }
-            .tab-btn { padding: 0.75rem 0.75rem; font-size: 0.75rem; }
         }
     </style>
 </head>
@@ -198,16 +141,25 @@
         </div>
     </header>
 
-    <nav class="tabs" role="tablist">
-        <button class="tab-btn active" data-tab="all" role="tab" aria-selected="true">All Signals</button>
-        <button class="tab-btn" data-tab="cve" role="tab" aria-selected="false">CVEs & Patches</button>
-        <button class="tab-btn" data-tab="ai" role="tab" aria-selected="false">AI Intelligence</button>
-        <button class="tab-btn" data-tab="cloud" role="tab" aria-selected="false">Cloud & Infra</button>
-    </nav>
+    <div class="content-grid">
+        <main>
+            <nav class="tabs" role="tablist">
+                <button class="tab-btn active" data-tab="all" role="tab">All Signals</button>
+                <button class="tab-btn" data-tab="cve" role="tab">CVEs & Patches</button>
+                <button class="tab-btn" data-tab="ai" role="tab">AI Intelligence</button>
+                <button class="tab-btn" data-tab="cloud" role="tab">Cloud & Infra</button>
+            </nav>
 
-    <ul class="threat-list" id="threat-feed">
-        <li class="empty-state">Loading threat intelligence...</li>
-    </ul>
+            <ul class="threat-list" id="threat-feed">
+                <li class="empty-state">Loading threat intelligence...</li>
+            </ul>
+        </main>
+
+        <aside class="sidebar">
+            <div class="sidebar-title">Trending Tags</div>
+            <div class="tag-cloud" id="tag-cloud"></div>
+        </aside>
+    </div>
 
     <footer>
         Generated by The AI Council Modernization Initiative <br>
@@ -215,16 +167,41 @@
     </footer>
 
     <script>
-        // Enhanced Tag Mapping for Tabs
         const TAG_MAP = {
             'csharp': ['csharp', '.net', 'asp.net', 'iis'],
             'php': ['php', 'apache mod_php'],
             'ai': ['ai', 'llm', 'agent', 'prompt injection', 'jailbreak', 'model release', 'claude', 'chatgpt', 'gemini', 'qwen', 'mistral'],
             'cloud': ['cloud', 'aws', 'azure', 'gcp', 'kubernetes', 'container', 'iam', 'bedrock', 'agentcore'],
-            'soc2': ['soc2', 'compliance', 'audit', 'cisa', 'kev', 'vulnerability', 'cve', 'exploit', 'patch', 'rce', 'zero-day']
+            'vulnerability': ['soc2', 'compliance', 'audit', 'cisa', 'kev', 'vulnerability', 'cve', 'exploit', 'patch', 'rce', 'zero-day', 'breach']
         };
 
         let allThreats = [];
+        let activeTab = 'all';
+        let activeTag = null;
+
+        // Parse URL hash on load to restore state
+        function parseHash() {
+            const params = new URLSearchParams(window.location.hash.slice(1));
+            activeTab = params.get('tab') || 'all';
+            activeTag = params.get('tag') || null;
+            
+            // Validate tab value
+            if (!['all', 'cve', 'ai', 'cloud'].includes(activeTab)) {
+                activeTab = 'all';
+            }
+        }
+
+        // Update URL hash without page reload
+        function updateHash() {
+            const params = new URLSearchParams();
+            if (activeTab !== 'all') params.set('tab', activeTab);
+            if (activeTag) params.set('tag', activeTag);
+            
+            const newHash = params.toString() ? '#' + params.toString() : '';
+            if (window.location.hash.slice(1) !== params.toString()) {
+                window.history.replaceState(null, '', newHash || window.location.pathname);
+            }
+        }
 
         async function loadThreats() {
             try {
@@ -239,7 +216,9 @@
                         year: 'numeric', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' 
                     });
                     
-                renderThreats(allThreats);
+                renderSidebar();
+                syncUIWithState();
+                applyFilters();
             } catch (error) {
                 document.getElementById('threat-feed').innerHTML = 
                     `<li class="empty-state">⚠️ Unable to load threat data. Check back later.</li>`;
@@ -248,7 +227,7 @@
         }
 
         function getTags(threat) {
-            const tags = new Set(['general']);
+            const tags = new Set();
             const lowerTitle = threat.title.toLowerCase();
             
             for (const [category, keywords] of Object.entries(TAG_MAP)) {
@@ -259,17 +238,81 @@
             return Array.from(tags);
         }
 
+        function renderSidebar() {
+            const tagCounts = {};
+            allThreats.forEach(t => {
+                getTags(t).forEach(tag => {
+                    tagCounts[tag] = (tagCounts[tag] || 0) + 1;
+                });
+            });
+
+            const sortedTags = Object.entries(tagCounts)
+                .sort((a, b) => b[1] - a[1])
+                .slice(0, 15);
+
+            const container = document.getElementById('tag-cloud');
+            container.innerHTML = sortedTags.map(([tag, count]) => `
+                <span class="tag-pill ${activeTag === tag ? 'active' : ''}" data-tag="${tag}">
+                    ${tag} <span class="tag-count">${count}</span>
+                </span>
+            `).join('');
+
+            container.querySelectorAll('.tag-pill').forEach(pill => {
+                pill.addEventListener('click', () => {
+                    const tag = pill.dataset.tag;
+                    activeTag = activeTag === tag ? null : tag;
+                    updateHash();
+                    syncUIWithState();
+                    applyFilters();
+                });
+            });
+        }
+
+        function syncUIWithState() {
+            // Sync tabs
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                const isActive = btn.dataset.tab === activeTab;
+                btn.classList.toggle('active', isActive);
+                btn.setAttribute('aria-selected', isActive.toString());
+            });
+            
+            // Re-render sidebar to update active tag styling
+            renderSidebar();
+        }
+
+        function applyFilters() {
+            let filtered = allThreats;
+
+            if (activeTab === 'cve') {
+                filtered = filtered.filter(t => {
+                    const tags = getTags(t);
+                    return tags.includes('vulnerability') || 
+                           t.title.toLowerCase().includes('cve') || 
+                           t.title.toLowerCase().includes('patch');
+                });
+            } else if (activeTab === 'ai') {
+                filtered = filtered.filter(t => getTags(t).includes('ai'));
+            } else if (activeTab === 'cloud') {
+                filtered = filtered.filter(t => getTags(t).includes('cloud'));
+            }
+
+            if (activeTag) {
+                filtered = filtered.filter(t => getTags(t).includes(activeTag));
+            }
+
+            renderThreats(filtered);
+        }
+
         function renderThreats(threats) {
             const container = document.getElementById('threat-feed');
-            
             if (threats.length === 0) {
-                container.innerHTML = '<li class="empty-state">No relevant threats found for current view.</li>';
+                container.innerHTML = '<li class="empty-state">No relevant threats found for current filters.</li>';
                 return;
             }
 
             container.innerHTML = threats.map(t => {
                 const tags = getTags(t);
-                const tagBadges = tags.filter(tag => tag !== 'general').map(tag => 
+                const tagBadges = tags.map(tag => 
                     `<span class="source-badge" style="margin-left:0.5rem;font-size:0.65rem;text-transform:uppercase;">${tag}</span>`
                 ).join('');
 
@@ -286,36 +329,26 @@
             }).join('');
         }
 
-        // Tab Logic
+        // Tab click handlers
         document.querySelectorAll('.tab-btn').forEach(btn => {
             btn.addEventListener('click', (e) => {
-                // Update active state
-                document.querySelectorAll('.tab-btn').forEach(b => {
-                    b.classList.remove('active');
-                    b.setAttribute('aria-selected', 'false');
-                });
-                e.target.classList.add('active');
-                e.target.setAttribute('aria-selected', 'true');
-                
-                const tab = e.target.dataset.tab;
-                let filtered = allThreats;
-
-                if (tab === 'cve') {
-                    filtered = allThreats.filter(t => {
-                        const tags = getTags(t);
-                        return tags.includes('soc2') || t.title.toLowerCase().includes('cve') || t.title.toLowerCase().includes('patch');
-                    });
-                } else if (tab === 'ai') {
-                    filtered = allThreats.filter(t => getTags(t).includes('ai'));
-                } else if (tab === 'cloud') {
-                    filtered = allThreats.filter(t => getTags(t).includes('cloud'));
-                }
-
-                renderThreats(filtered);
+                activeTab = e.target.dataset.tab;
+                activeTag = null; // Reset tag when changing tabs
+                updateHash();
+                syncUIWithState();
+                applyFilters();
             });
         });
 
+        // Handle browser back/forward navigation
+        window.addEventListener('hashchange', () => {
+            parseHash();
+            syncUIWithState();
+            applyFilters();
+        });
+
         // Initialize
+        parseHash();
         loadThreats();
         setInterval(loadThreats, 300000);
     </script>
