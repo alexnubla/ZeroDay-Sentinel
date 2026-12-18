@@ -47,10 +47,10 @@ def get_rss_links():
             print(f"❌ Failed to fetch rss-sources.md: HTTP {response.status_code}")
             return []
         
-        # Robust Regex: Matches Feedburner, /feed, .xml, .rss, /atom paths
-        # Specifically handles The Hacker News Feedburner URL format
+        # Support BOTH Markdown [text](url) AND plain text "Title — url" / "Title - url"
         urls = re.findall(
-            r'(https?://[^\s\)]+(?:\.xml|\.rss|/feed/?|/atom/?|/TheHackersNews))', 
+            r'(?:\[.*?\]\((https?://[^\s\)]+(?:\.xml|\.rss|/feed/?|/atom/?|/TheHackersNews))\)|'
+            r'https?://[^\s\)]+(?:\.xml|\.rss|/feed/?|/atom/?|/TheHackersNews))', 
             response.text
         )
         
