@@ -1,17 +1,22 @@
 {
   "date": "2026-12-18",
-  "last_updated": "2026-12-18T22:31:10.122406",
-  "total_sources_monitored": 43,
+  "last_updated": "2026-12-18T22:48:33.116509",
+  "total_sources_monitored": 50,
   "relevant_threats": [
-    {
-      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-      "source": "All CISA Advisories"
-    },
     {
       "title": "The Com\u2019s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
       "link": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
       "source": "Unit 42"
+    },
+    {
+      "title": "Why your coding agent looks like a C2 implant",
+      "link": "https://www.sysdig.com/blog/why-your-coding-agent-looks-like-a-c2-implant",
+      "source": "Sysdig Blog"
+    },
+    {
+      "title": "The citizen developer: Securing agentic AI use across your organization",
+      "link": "https://www.sysdig.com/blog/citizen-developer-securing-agentic-ai-use-across-organization",
+      "source": "Sysdig Blog"
     },
     {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -19,34 +24,14 @@
       "source": "OpenAI News"
     },
     {
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "source": "Hugging Face - Blog"
+      "title": "FBI warns of fake \u2018CITA Lab\u2019 company operating as North Korean front for blockchain attacks",
+      "link": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+      "source": "The Record from Recorded Future News"
     },
     {
-      "title": "Meta\u2019s massive AI data center is putting Congress\u2019 new permitting law to the test",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "source": "AI | The Verge"
-    },
-    {
-      "title": "In Other News: Deloitte Breach Affects 390k, Google\u2019s Gemini Titanium, Record Crypto Theft",
-      "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "Fake Job Interview Led to 1Password Data Breach",
-      "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
-      "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
-      "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
-      "source": "SecurityWeek"
+      "title": "More than 20 brands hit in 10 days as Britain\u2019s Christmas cyber breach wave spreads",
+      "link": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+      "source": "The Record from Recorded Future News"
     },
     {
       "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
@@ -69,49 +54,19 @@
       "source": "AI News & Artificial Intelligence | TechCrunch"
     },
     {
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer"
+      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+      "source": "All CISA Advisories"
     },
     {
-      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-      "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-      "source": "BleepingComputer"
+      "title": "Oracle24Shell: Pre-authentication RCE in Oracle Database (CVE-2026-127507)",
+      "link": "https://securitylabs.datadoghq.com/articles/oracle24shell-pre-authentication-rce-oracle-database/",
+      "source": "Datadog Security Labs"
     },
     {
-      "title": "1Password links November security breach to fake job interview",
-      "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
-      "link": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
-      "link": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
-      "source": "The Decoder"
-    },
-    {
-      "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
-      "link": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
-      "link": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
-      "link": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
-      "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-      "source": "The Decoder"
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face - Blog"
     },
     {
       "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
@@ -144,19 +99,84 @@
       "source": "The Hacker News"
     },
     {
-      "title": "FBI warns of fake \u2018CITA Lab\u2019 company operating as North Korean front for blockchain attacks",
-      "link": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
-      "source": "The Record from Recorded Future News"
+      "title": "MCP Scans and AI-Named SSH Logins; PHP Security Update; Exploited Barracuda ESG Flaw (Dec 18 2026)",
+      "link": "https://isc.sans.edu/podcastdetail/10224",
+      "source": "SANS Internet Stormcenter Daily Cyber Security Podcast (Stormcast)"
     },
     {
-      "title": "More than 20 brands hit in 10 days as Britain\u2019s Christmas cyber breach wave spreads",
-      "link": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
-      "source": "The Record from Recorded Future News"
+      "title": "In Other News: Deloitte Breach Affects 390k, Google\u2019s Gemini Titanium, Record Crypto Theft",
+      "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+      "source": "SecurityWeek"
     },
     {
-      "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
-      "source": "darkreading"
+      "title": "Fake Job Interview Led to 1Password Data Breach",
+      "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+      "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+      "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Meta\u2019s massive AI data center is putting Congress\u2019 new permitting law to the test",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "source": "AI | The Verge"
+    },
+    {
+      "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+      "link": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+      "link": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+      "source": "The Decoder"
+    },
+    {
+      "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
+      "link": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
+      "link": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
+      "link": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
+      "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "1Password links November security breach to fake job interview",
+      "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+      "source": "BleepingComputer"
     }
   ]
 }
