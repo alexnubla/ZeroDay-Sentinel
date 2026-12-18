@@ -2,6 +2,7 @@ import feedparser
 import requests
 import re
 import os
+import json
 import smtplib
 from email.mime.text import MIMEText
 from email.mime.multipart import MIMEMultipart
@@ -14,12 +15,14 @@ REPO_OWNER = "alexnubla"
 REPO_NAME = "ZeroDay-Sentinel"
 GITHUB_RAW_URL = f"https://raw.githubusercontent.com/{REPO_OWNER}/{REPO_NAME}/main/rss-sources.md"
 
+# Email Configuration (Loaded from GitHub Secrets)
 SMTP_SERVER = os.getenv("SMTP_SERVER", "smtp.gmail.com")
 SMTP_PORT = int(os.getenv("SMTP_PORT", "587"))
 SENDER_EMAIL = os.getenv("SENDER_EMAIL", "")
 SENDER_PASSWORD = os.getenv("SENDER_PASSWORD", "")
 RECIPIENT_EMAILS = [e.strip() for e in os.getenv("RECIPIENT_EMAILS", "").split(",") if e.strip()]
 
+# Signal vs Noise Keywords (Derived from rss-sources.md)
 RELEVANT_KEYWORDS = [
     'cve', 'exploit', 'zero-day', 'ai', 'llm', 'cloud', 'breach', 
     'supply chain', 'npm', 'pypi', 'container', 'kubernetes', 
@@ -44,17 +47,15 @@ def get_rss_links():
             print(f"❌ Failed to fetch rss-sources.md: HTTP {response.status_code}")
             return []
         
-        # DEBUG: Print first 200 chars to verify content
-        print(f"DEBUG: Fetched {len(response.text)} chars from rss-sources.md")
-        
-        # Updated Regex: Captures Feedburner, /feed, .xml, .rss, /atom paths
+        # Robust Regex: Matches Feedburner, /feed, .xml, .rss, /atom paths
+        # Specifically handles The Hacker News Feedburner URL format
         urls = re.findall(
             r'(https?://[^\s\)]+(?:\.xml|\.rss|/feed/?|/atom/?|/TheHackersNews))', 
             response.text
         )
         
         cleaned_urls = list(set([u.rstrip('/') for u in urls]))
-        print(f"DEBUG: Extracted {len(cleaned_urls)} unique RSS URLs")
+        print(f"📡 Extracted {len(cleaned_urls)} unique RSS sources")
         return cleaned_urls
         
     except Exception as e:
@@ -62,12 +63,14 @@ def get_rss_links():
         return []
 
 def is_relevant(title):
+    """Filters items based on Relevant vs Skippable criteria."""
     lower_title = title.lower()
     if any(kw in lower_title for kw in SKIP_KEYWORDS):
         return False
     return any(kw in lower_title for kw in RELEVANT_KEYWORDS)
 
 def fetch_new_items(feeds, hours=24):
+    """Scans feeds for relevant items within the specified timeframe."""
     new_items = []
     cutoff_time = datetime.now() - timedelta(hours=hours)
     
@@ -87,7 +90,22 @@ def fetch_new_items(feeds, hours=24):
             continue
     return new_items
 
+def save_dashboard_data(threats, source_count):
+    """Generates public/data/threats.json for the GitHub Pages website."""
+    output = {
+        "last_updated": datetime.now().isoformat(),
+        "total_sources_monitored": source_count,
+        "relevant_threats": threats
+    }
+    
+    os.makedirs("public/data", exist_ok=True)
+    with open("public/data/threats.json", "w") as f:
+        json.dump(output, f, indent=2)
+        
+    print(f"💾 Dashboard data saved: {len(threats)} threats to public/data/threats.json")
+
 def send_email(threats):
+    """Formats and sends the threat digest via SMTP."""
     if not SENDER_EMAIL or not RECIPIENT_EMAILS:
         print("⚠️ Email credentials missing. Skipping send.")
         return
@@ -124,7 +142,6 @@ def send_email(threats):
 if __name__ == "__main__":
     print("🕵️ ZeroDay-Sentinel: Scanning global signals...")
     links = get_rss_links()
-    print(f"📡 Monitoring {len(links)} sources from rss-sources.md")
     
     threats = fetch_new_items(links, hours=24) 
     
@@ -135,3 +152,6 @@ if __name__ == "__main__":
         send_email(threats)
     else:
         print("✅ No new high-priority threats found in the last 24h.")
+    
+    # ALWAYS generate JSON for the website, even if no new threats found
+    save_dashboard_data(threats, len(links))
