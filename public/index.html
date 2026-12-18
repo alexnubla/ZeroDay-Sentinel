@@ -367,37 +367,38 @@
             }).join('');
         }
 
-        // Initialize Date Navigation (Only shows dates with existing data)
-        async function initDateNav() {
-            const nav = document.getElementById('date-nav');
-            const validDates = [];
-            
-            // Check last 7 days for existing JSON files
-            for (let i = 0; i < 7; i++) {
-                const d = new Date();
-                d.setDate(d.getDate() - i);
-                const dateStr = d.toISOString().split('T')[0];
-                
-                try {
-                    const res = await fetch(`data/${dateStr}.json`, { method: 'HEAD' });
-                    if (res.ok) validDates.push(dateStr);
-                } catch (e) { /* Skip missing files */ }
-            }
-            
-            // Render only valid dates + Weekly View
-            nav.innerHTML = validDates.map(d => 
-                `<button class="date-btn ${d === currentDate ? 'active' : ''}" 
-                         data-date="${d}">${new Date(d).toLocaleDateString(undefined, {month:'short', day:'numeric'})}</button>`
-            ).join('') + 
-            `<button class="date-btn weekly-btn ${currentDate === 'weekly' ? 'active' : ''}" data-date="weekly">📅 7-Day View</button>`;
-            
-            nav.querySelectorAll('.date-btn').forEach(btn => {
-                btn.addEventListener('click', () => {
-                    loadData(btn.dataset.date);
-                    updateHash();
-                });
-            });
-        }
+// Initialize Date Navigation (Shows "Today" + Past 6 Days + Weekly View)
+async function initDateNav() {
+    const nav = document.getElementById('date-nav');
+    const validDates = [];
+    
+    // Check last 7 days for existing JSON files
+    for (let i = 0; i < 7; i++) {
+        const d = new Date();
+        d.setDate(d.getDate() - i);
+        const dateStr = d.toISOString().split('T')[0];
+        
+        try {
+            const res = await fetch(`data/${dateStr}.json`, { method: 'HEAD' });
+            if (res.ok) validDates.push(dateStr);
+        } catch (e) { /* Skip missing files */ }
+    }
+    
+    // Render dates with "Today" label for the first entry
+    nav.innerHTML = validDates.map((d, index) => {
+        const label = index === 0 ? 'Today' : new Date(d).toLocaleDateString(undefined, {month:'short', day:'numeric'});
+        return `<button class="date-btn ${d === currentDate ? 'active' : ''}" 
+                 data-date="${d}">${label}</button>`;
+    }).join('') + 
+    `<button class="date-btn weekly-btn ${currentDate === 'weekly' ? 'active' : ''}" data-date="weekly">📅 7-Day View</button>`;
+    
+    nav.querySelectorAll('.date-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+            loadData(btn.dataset.date);
+            updateHash();
+        });
+    });
+}
 
         // Tab click handlers
         document.querySelectorAll('.tab-btn').forEach(btn => {
