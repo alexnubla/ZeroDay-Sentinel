@@ -39,13 +39,41 @@
             padding: 2rem 1.5rem;
         }
 
-        header { margin-bottom: 2rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1rem; }
+        /* Header & Logo Styling */
+        header { 
+            margin-bottom: 2rem; 
+            border-bottom: 1px solid var(--border-color); 
+            padding-bottom: 1.5rem; 
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .logo-container {
+            flex-shrink: 0;
+            width: 64px;
+            height: 64px;
+            border-radius: 12px;
+            overflow: hidden;
+            background: #0a192f; /* Matches logo background */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .header-content { flex-grow: 1; }
         
         h1 { 
             font-size: 1.5rem; 
             font-weight: 700; 
             letter-spacing: -0.02em; 
-            margin-bottom: 0.5rem;
+            margin-bottom: 0.25rem;
         }
 
         .subtitle { 
@@ -139,12 +167,24 @@
         }
 
         @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 480px) {
+            header { flex-direction: column; text-align: center; gap: 0.75rem; }
+            .logo-container { width: 56px; height: 56px; }
+        }
     </style>
 </head>
 <body>
     <header>
-        <h1>🕵️ ZeroDay Sentinel</h1>
-        <div class="subtitle">Automated Threat Intelligence • Updated <span id="last-updated">Loading...</span></div>
+        <div class="logo-container">
+            <!-- Ensure this path matches where you store the file -->
+            <img src="assets/ai-council-logo.png" alt="The AI Council Logo">
+        </div>
+        <div class="header-content">
+            <h1>🕵️ ZeroDay Sentinel</h1>
+            <div class="subtitle">Automated Threat Intelligence • Updated <span id="last-updated">Loading...</span></div>
+        </div>
     </header>
 
     <div class="filters">
