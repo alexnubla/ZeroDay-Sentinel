@@ -44,6 +44,7 @@
             padding: 2rem 1.5rem;
         }
 
+        /* Header & Logo */
         header { 
             margin-bottom: 2rem; 
             border-bottom: 1px solid var(--border-color); 
@@ -71,6 +72,7 @@
         h1 { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 0.25rem; }
         .subtitle { font-size: 0.9rem; color: var(--meta-color); font-family: var(--font-mono); }
 
+        /* Layout Grid */
         .content-grid {
             display: grid;
             grid-template-columns: 1fr var(--sidebar-width);
@@ -78,10 +80,11 @@
             align-items: start;
         }
 
+        /* Navigation Tabs */
         .tabs {
             display: flex;
             gap: 0.25rem;
-            margin-bottom: 2rem;
+            margin-bottom: 1rem;
             border-bottom: 1px solid var(--border-color);
             overflow-x: auto;
             padding-bottom: 1px;
@@ -95,6 +98,28 @@
         .tab-btn:hover { color: var(--text-color); }
         .tab-btn.active { color: var(--tab-active-text); background: var(--tab-active-bg); border-radius: 6px 6px 0 0; font-weight: 600; }
 
+        /* Date History Toggle */
+        .date-nav {
+            display: flex;
+            gap: 0.5rem;
+            margin-bottom: 2rem;
+            overflow-x: auto;
+            padding-bottom: 0.5rem;
+            scrollbar-width: thin;
+        }
+
+        .date-btn {
+            background: var(--border-color); border: 1px solid transparent;
+            color: var(--meta-color); padding: 0.4rem 0.8rem; border-radius: 6px;
+            font-size: 0.75rem; cursor: pointer; transition: all 0.2s ease;
+            font-family: var(--font-mono); white-space: nowrap; flex-shrink: 0;
+        }
+        .date-btn:hover { border-color: var(--text-color); color: var(--text-color); }
+        .date-btn.active { background: var(--text-color); color: var(--bg-color); border-color: var(--text-color); }
+        .weekly-btn { background: transparent; border: 1px dashed var(--meta-color); }
+        .weekly-btn.active { border-style: solid; }
+
+        /* Sidebar Tags */
         .sidebar { position: sticky; top: 2rem; }
         .sidebar-title { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--meta-color); margin-bottom: 1rem; font-weight: 600; }
         
@@ -109,6 +134,7 @@
         .tag-pill.active { background: var(--text-color); color: var(--bg-color); }
         .tag-count { opacity: 0.7; margin-left: 0.25rem; }
 
+        /* Threat Feed */
         .threat-list { list-style: none; }
         .threat-item { padding: 1.25rem 0; border-bottom: 1px solid var(--border-color); animation: fadeIn 0.3s ease-in; }
         .threat-item:last-child { border-bottom: none; }
@@ -122,6 +148,7 @@
         footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--border-color); font-size: 0.75rem; color: var(--meta-color); text-align: center; }
         @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
 
+        /* Mobile Responsiveness */
         @media (max-width: 768px) {
             .content-grid { grid-template-columns: 1fr; }
             .sidebar { position: static; order: -1; margin-bottom: 2rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1.5rem; }
@@ -149,6 +176,10 @@
                 <button class="tab-btn" data-tab="ai" role="tab">AI Intelligence</button>
                 <button class="tab-btn" data-tab="cloud" role="tab">Cloud & Infra</button>
             </nav>
+
+            <div class="date-nav" id="date-nav">
+                <!-- Dates injected via JS -->
+            </div>
 
             <ul class="threat-list" id="threat-feed">
                 <li class="empty-state">Loading threat intelligence...</li>
@@ -178,6 +209,7 @@
         let allThreats = [];
         let activeTab = 'all';
         let activeTag = null;
+        let currentDate = new Date().toISOString().split('T')[0]; // YYYY-MM-DD
 
         // Parse URL hash on load to restore state
         function parseHash() {
@@ -185,10 +217,7 @@
             activeTab = params.get('tab') || 'all';
             activeTag = params.get('tag') || null;
             
-            // Validate tab value
-            if (!['all', 'cve', 'ai', 'cloud'].includes(activeTab)) {
-                activeTab = 'all';
-            }
+            if (!['all', 'cve', 'ai', 'cloud'].includes(activeTab)) activeTab = 'all';
         }
 
         // Update URL hash without page reload
@@ -196,22 +225,26 @@
             const params = new URLSearchParams();
             if (activeTab !== 'all') params.set('tab', activeTab);
             if (activeTag) params.set('tag', activeTag);
+            if (currentDate !== new Date().toISOString().split('T')[0]) params.set('date', currentDate);
             
             const newHash = params.toString() ? '#' + params.toString() : '';
-            if (window.location.hash.slice(1) !== params.toString()) {
-                window.history.replaceState(null, '', newHash || window.location.pathname);
-            }
+            window.history.replaceState(null, '', newHash || window.location.pathname);
         }
 
-        async function loadThreats() {
+        async function loadData(dateStr) {
+            currentDate = dateStr;
+            const isWeekly = dateStr === 'weekly';
+            const url = isWeekly ? 'data/threats.json' : `data/${dateStr}.json`;
+            
             try {
-                const response = await fetch('data/threats.json');
-                if (!response.ok) throw new Error('Failed to load data');
+                const response = await fetch(url + '?t=' + Date.now()); // Cache bust
+                if (!response.ok) throw new Error(`Failed to load ${url}`);
                 
                 const data = await response.json();
                 allThreats = data.relevant_threats || [];
                 
                 document.getElementById('last-updated').textContent = 
+                    isWeekly ? 'Last 7 Days Aggregate' : 
                     new Date(data.last_updated).toLocaleDateString(undefined, { 
                         year: 'numeric', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' 
                     });
@@ -221,7 +254,7 @@
                 applyFilters();
             } catch (error) {
                 document.getElementById('threat-feed').innerHTML = 
-                    `<li class="empty-state">⚠️ Unable to load threat data. Check back later.</li>`;
+                    `<li class="empty-state">⚠️ No data available for ${dateStr}. Check back later.</li>`;
                 console.error(error);
             }
         }
@@ -273,7 +306,12 @@
             document.querySelectorAll('.tab-btn').forEach(btn => {
                 const isActive = btn.dataset.tab === activeTab;
                 btn.classList.toggle('active', isActive);
-                btn.setAttribute('aria-selected', isActive.toString());
+            });
+            
+            // Sync dates
+            document.querySelectorAll('.date-btn').forEach(btn => {
+                const isActive = btn.dataset.date === currentDate;
+                btn.classList.toggle('active', isActive);
             });
             
             // Re-render sidebar to update active tag styling
@@ -281,7 +319,7 @@
         }
 
         function applyFilters() {
-            let filtered = allThreats;
+            let filtered = [...allThreats];
 
             if (activeTab === 'cve') {
                 filtered = filtered.filter(t => {
@@ -329,6 +367,30 @@
             }).join('');
         }
 
+        // Initialize Date Navigation
+        function initDateNav() {
+            const nav = document.getElementById('date-nav');
+            const dates = [];
+            for (let i = 0; i < 7; i++) {
+                const d = new Date();
+                d.setDate(d.getDate() - i);
+                dates.push(d.toISOString().split('T')[0]);
+            }
+            
+            nav.innerHTML = dates.map(d => 
+                `<button class="date-btn ${d === currentDate ? 'active' : ''}" 
+                         data-date="${d}">${new Date(d).toLocaleDateString(undefined, {month:'short', day:'numeric'})}</button>`
+            ).join('') + 
+            `<button class="date-btn weekly-btn ${currentDate === 'weekly' ? 'active' : ''}" data-date="weekly">📅 7-Day View</button>`;
+            
+            nav.querySelectorAll('.date-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    loadData(btn.dataset.date);
+                    updateHash();
+                });
+            });
+        }
+
         // Tab click handlers
         document.querySelectorAll('.tab-btn').forEach(btn => {
             btn.addEventListener('click', (e) => {
@@ -343,14 +405,20 @@
         // Handle browser back/forward navigation
         window.addEventListener('hashchange', () => {
             parseHash();
-            syncUIWithState();
-            applyFilters();
+            const dateParam = new URLSearchParams(window.location.hash.slice(1)).get('date');
+            if (dateParam && dateParam !== currentDate) {
+                loadData(dateParam);
+            } else {
+                syncUIWithState();
+                applyFilters();
+            }
         });
 
         // Initialize
         parseHash();
-        loadThreats();
-        setInterval(loadThreats, 300000);
+        initDateNav();
+        loadData(currentDate);
+        setInterval(() => loadData(currentDate), 300000);
     </script>
 </body>
 </html>
