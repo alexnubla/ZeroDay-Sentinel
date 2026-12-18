@@ -10,11 +10,14 @@ These are the sources the fetcher checks during each digest run.
 - BleepingComputer — https://www.bleepingcomputer.com/feed/
 - Krebs on Security — https://krebsonsecurity.com/feed/
 - Dark Reading — https://www.darkreading.com/rss.xml
-- Unit 42 Palo Alto Networks - https://unit42.paloaltonetworks.com/feed/
-- Securelist (Kaspersky) - https://securelist.com/feed/
+- Unit 42 Palo Alto Networks — https://unit42.paloaltonetworks.com/feed/
+- Securelist (Kaspersky) — https://securelist.com/feed/
 - The Record (Recorded Future) — https://therecord.media/feed
-- Flashpoint Intel - https://flashpoint.io/blog/category/intelligence/feed/
+- Flashpoint Intel — https://flashpoint.io/blog/category/intelligence/feed/
 - SecurityWeek — https://feeds.feedburner.com/securityweek
+- CrowdStrike Blog — https://www.crowdstrike.com/en-us/blog/feed
+- Cofense — https://cofense.com/feed
+- SANS Internet Storm Center (Daily Podcast) — https://isc.sans.edu/dailypodcast.xml
 
 ## Government, Compliance & SOC2
 
@@ -29,13 +32,17 @@ These are the sources the fetcher checks during each digest run.
 - FTC Consumer Protection (Privacy Enforcement) - https://www.ftc.gov/news-events/news/press-releases/rss.xml
 - NIST CSF Updates - https://csrc.nist.gov/feeds/csf-updates.xml
 
-## Cloud & Infrastructure (Azure/AWS/GCP)
+## Cloud & Infrastructure (Azure/AWS/GCP/Edge)
 
-- Microsoft Security Response Center (MSRC) - https://msrc.microsoft.com/blog/feed
-- AWS Security Blog - https://aws.amazon.com/blogs/security/feed/
+- Microsoft Security Response Center (MSRC) — https://msrc.microsoft.com/blog/feed
+- AWS Security Blog — https://aws.amazon.com/blogs/security/feed/
 - AWS News Blog — https://aws.amazon.com/blogs/aws/feed/
 - Google Cloud Security — https://cloudblog.withgoogle.com/products/identity-security/rss/
-- Google Cloud Threat Intelligence - https://cloud.google.com/blog/topics/threat-intelligence/feed
+- Google Cloud Threat Intelligence — https://cloud.google.com/blog/topics/threat-intelligence/feed
+- Datadog Security Labs — https://securitylabs.datadoghq.com/rss/feed.xml
+- Sysdig Blog — https://sysdig.com/feed/
+- Cloudflare Security Blog — https://blog.cloudflare.com/tag/security/rss/
+
 
 ## Developer, Supply Chain & Language Specific
 
@@ -45,13 +52,26 @@ These are the sources the fetcher checks during each digest run.
 - Hugging Face Security - https://huggingface.co/blog/security/feed
 - Hugging Face Blog — https://huggingface.co/blog/feed.xml
 
-## Cybersecurity — Research & Threat Intel
+## Cybersecurity — Research, Offensive & Threat Intel
 
 - SentinelOne Labs — https://www.sentinelone.com/feed/
 - Cisco Talos — https://blog.talosintelligence.com/rss/
 - PortSwigger Research — https://portswigger.net/research/rss
 - Trail of Bits — https://blog.trailofbits.com/feed/
 - Google Project Zero — https://projectzero.google/feed.xml
+- watchTowr Labs — https://labs.watchtowr.com/rss/
+- The DFIR Report — https://thedfirreport.com/feed/
+
+## AI Security & LLM Red-Teaming
+
+- arXiv CS.CR (Cryptography & Security / Adversarial ML) — https://rss.arxiv.org/rss/cs.CR
+- Hugging Face Security — https://huggingface.co/blog/security/feed
+- OWASP Top 10 for LLMs — https://owasp.org/www-project-top-10-for-large-language-model-applications/feed/
+- Microsoft Security Response Center (AI Red Team tag/releases) — https://msrc.microsoft.com/blog/feed
+- Lakera Blog (AI Security & Agentic Red-Teaming) — *check `https://www.lakera.ai/blog/rss.xml` or subscribe via aggregator*
+- MITRE ATLAS (Adversarial Threat Landscape for AI Systems) — *track GitHub releases/commits at `https://github.com/mitre-atlas/atlas-data/releases.atom`*
+
+> **Filtering tip:** `arXiv CS.CR` is high-volume. Filter titles/abstracts in your fetcher for keywords like `prompt injection`, `jailbreak`, `red team`, `LLM`, `agent`, `MCP`, or `adversarial`.
 
 ## CVE & Patch Tracking
 
@@ -107,10 +127,9 @@ RSS.app.
 - @ProjectDiscovery — nuclei, security tooling
 - @PortSwigger — web security research
 
-> **No RSS available:** Wiz, Datadog, Upwind, Orca, Sysdig, Aqua Security,
-> Azure/MSRC. Most cloud security vendors don't publish RSS feeds.
-> Their news typically surfaces via the Primary cybersec feeds above.
-
+> **Note on cloud security vendors:** Datadog Security Labs, Sysdig, and
+> Cloudflare are now included above. Wiz, Upwind, Orca, and Aqua Security
+> are still easiest to track via RSS aggregators or the Primary cybersec feeds.
 
 ---
 
