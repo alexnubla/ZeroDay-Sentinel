@@ -47,14 +47,18 @@ def get_rss_links():
             print(f"❌ Failed to fetch rss-sources.md: HTTP {response.status_code}")
             return []
         
-        # Support BOTH Markdown [text](url) AND plain text "Title — url" / "Title - url"
-        urls = re.findall(
-            r'(?:\[.*?\]\((https?://[^\s\)]+(?:\.xml|\.rss|/feed/?|/atom/?|/TheHackersNews))\)|'
-            r'https?://[^\s\)]+(?:\.xml|\.rss|/feed/?|/atom/?|/TheHackersNews))', 
-            response.text
-        )
+        # Step 1: Extract ALL http/https URLs regardless of markdown or plain text format
+        all_urls = re.findall(r'https?://[^\s\)]+', response.text)
         
-        cleaned_urls = list(set([u.rstrip('/') for u in urls]))
+        # Step 2: Filter for actual RSS/Atom feed indicators
+        feed_indicators = ['.xml', '.rss', '/feed', '/atom', 'Feedburner']
+        rss_urls = [
+            url.rstrip('/').rstrip('?') 
+            for url in all_urls 
+            if any(indicator in url.lower() for indicator in feed_indicators)
+        ]
+        
+        cleaned_urls = list(set(rss_urls))
         print(f"📡 Extracted {len(cleaned_urls)} unique RSS sources")
         return cleaned_urls
         
