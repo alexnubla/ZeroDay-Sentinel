@@ -23,6 +23,11 @@ These are the sources the fetcher checks during each digest run.
 - NVD (National Vulnerability Database) - https://nvd.nist.gov/feeds/xml/cve/misc/nvd-rss-analyzed.xml
 - FBI Flash Alerts - https://www.fbi.gov/news/stories/rss.xml
 - OWASP Top 10 for LLMs - https://owasp.org/www-project-top-10-for-large-language-model-applications/feed/
+- ENISA (EU Cybersecurity Agency) - https://www.enisa.europa.eu/news/rss
+- NCSC UK (National Cyber Security Centre) - https://www.ncsc.gov.uk/api/1/services/v1/news-rss-feed.xml
+- ISO 27001 Academy (Standards Updates) - https://27001academy.com/feed/
+- FTC Consumer Protection (Privacy Enforcement) - https://www.ftc.gov/news-events/news/press-releases/rss.xml
+- NIST CSF Updates - https://csrc.nist.gov/feeds/csf-updates.xml
 
 ## Cloud & Infrastructure (Azure/AWS/GCP)
 
