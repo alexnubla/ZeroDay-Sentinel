@@ -1,9 +1,9 @@
 name: ZeroDay Sentinel Scan
 
 on:
-  # Allows you to run this workflow manually from the Actions tab
+  # Allows manual triggering from the Actions tab
   workflow_dispatch:
-  # Runs automatically at 15:00 UTC (08:00 AM PST) every day
+  # Runs automatically at 15:00 UTC (08:00 AM PST) daily
   schedule:
     - cron: '0 15 * * *'
 
@@ -26,6 +26,10 @@ jobs:
           pip install -r requirements.txt
 
       - name: Run ZeroDay Sentinel
-        run: |
-          echo "🚀 Starting Threat Intelligence Scan..."
-          python sentinel.py
+        env:
+          SMTP_SERVER: ${{ secrets.SMTP_SERVER }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SENDER_EMAIL: ${{ secrets.SENDER_EMAIL }}
+          SENDER_PASSWORD: ${{ secrets.SENDER_PASSWORD }}
+          RECIPIENT_EMAILS: ${{ secrets.RECIPIENT_EMAILS }}
+        run: python sentinel.py
