@@ -14,7 +14,6 @@ These are the sources the fetcher checks during each digest run.
 - Securelist (Kaspersky) - https://securelist.com/feed/
 - The Record (Recorded Future) — https://therecord.media/feed
 - Flashpoint Intel - https://flashpoint.io/blog/category/intelligence/feed/
-- Flashpoint — https://flashpoint.io/feed/
 - SecurityWeek — https://feeds.feedburner.com/securityweek
 
 ## Government, Compliance & SOC2
@@ -64,7 +63,6 @@ These are the sources the fetcher checks during each digest run.
 - Simon Willison — https://simonwillison.net/atom/everything/
 - Lilian Weng (OpenAI) — https://lilianweng.github.io/index.xml
 - The Verge AI — https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
-- Latest AI model releases - https://www.nocode.mba/ai-release-tracker
 
 ## Twitter / X (manual — automation blocked)
 
