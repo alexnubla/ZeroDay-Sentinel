@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-18T16:52:58.380643",
-  "total_sources_monitored": 32,
+  "last_updated": "2026-12-18T17:09:56.650264",
+  "total_sources_monitored": 33,
   "relevant_threats": [
     {
-      "title": "llm-openai-via-codex 0.1a1",
-      "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-      "source": "Simon Willison's Weblog"
+      "title": "Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore",
+      "link": "https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/",
+      "source": "AWS Security Blog"
     },
     {
-      "title": "UK mountains in the Grand Canyon",
-      "link": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
-      "source": "Simon Willison's Weblog"
+      "title": "Manage time-bound access to customer accounts with AWS IAM Cross Organization Delegation and Access",
+      "link": "https://aws.amazon.com/blogs/security/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access/",
+      "source": "AWS Security Blog"
     },
     {
       "title": "In Other News: Deloitte Breach Affects 390k, Google\u2019s Gemini Titanium, Record Crypto Theft",
@@ -38,6 +38,56 @@
       "source": "SecurityWeek"
     },
     {
+      "title": "The Com\u2019s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+      "link": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+      "source": "Unit 42"
+    },
+    {
+      "title": "FBI warns of fake \u2018CITA Lab\u2019 company operating as North Korean front for blockchain attacks",
+      "link": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+      "source": "The Record from Recorded Future News"
+    },
+    {
+      "title": "More than 20 brands hit in 10 days as Britain\u2019s Christmas cyber breach wave spreads",
+      "link": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+      "source": "The Record from Recorded Future News"
+    },
+    {
+      "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
+      "link": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
+      "link": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
+      "link": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
+      "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
+      "link": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
+      "link": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Meta\u2019s massive AI data center is putting Congress\u2019 new permitting law to the test",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "source": "AI | The Verge"
+    },
+    {
       "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
       "source": "darkreading"
@@ -46,6 +96,16 @@
       "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
       "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
       "source": "darkreading"
+    },
+    {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face - Blog"
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "Hugging Face - Blog"
     },
     {
       "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
@@ -78,11 +138,6 @@
       "source": "The Hacker News"
     },
     {
-      "title": "The Com\u2019s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
-      "link": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
-      "source": "Unit 42"
-    },
-    {
       "title": "OpenAI adds live video chat to ChatGPT",
       "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
       "source": "AI News & Artificial Intelligence | TechCrunch"
@@ -100,11 +155,6 @@
     {
       "title": "Claude will now let you trigger tasks and write emails by voice",
       "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "source": "AI News & Artificial Intelligence | TechCrunch"
-    },
-    {
-      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-      "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
       "source": "AI News & Artificial Intelligence | TechCrunch"
     },
     {
@@ -131,46 +181,6 @@
       "title": "Redis suffers security breach exposing customer database backups",
       "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
       "source": "BleepingComputer"
-    },
-    {
-      "title": "Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore",
-      "link": "https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/",
-      "source": "AWS Security Blog"
-    },
-    {
-      "title": "Manage time-bound access to customer accounts with AWS IAM Cross Organization Delegation and Access",
-      "link": "https://aws.amazon.com/blogs/security/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access/",
-      "source": "AWS Security Blog"
-    },
-    {
-      "title": "How AWS and OpenAI created a more secure training environment for frontier models",
-      "link": "https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/",
-      "source": "AWS Security Blog"
-    },
-    {
-      "title": "FBI warns of fake \u2018CITA Lab\u2019 company operating as North Korean front for blockchain attacks",
-      "link": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
-      "source": "The Record from Recorded Future News"
-    },
-    {
-      "title": "More than 20 brands hit in 10 days as Britain\u2019s Christmas cyber breach wave spreads",
-      "link": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
-      "source": "The Record from Recorded Future News"
-    },
-    {
-      "title": "Meta\u2019s massive AI data center is putting Congress\u2019 new permitting law to the test",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "source": "AI | The Verge"
-    },
-    {
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "source": "Hugging Face - Blog"
-    },
-    {
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "source": "Hugging Face - Blog"
     }
   ]
 }
