@@ -1,10 +1,12 @@
 name: ZeroDay Sentinel Scan
 
 on:
-  # Allows manual triggering from the Actions tab
+  # Allows manual triggering from the Actions tab for testing
   workflow_dispatch:
   # Runs automatically at 14:00 UTC (06:00 AM PST / 05:00 AM PDT)
-  # Note: GitHub Actions cron uses UTC. Adjust seasonally for DST.
+  # NOTE: GitHub Actions cron uses UTC. Adjust seasonally for DST.
+  # Winter (PST): '0 14 * * *' = 06:00 AM
+  # Summer (PDT): '0 13 * * *' = 06:00 AM
   schedule:
     - cron: '0 14 * * *'
 
