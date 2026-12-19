@@ -1,37 +1,82 @@
 {
-  "date": "2026-12-18",
-  "last_updated": "2026-12-18T22:48:33.116509",
+  "date": "2026-12-19",
+  "last_updated": "2026-12-19T18:00:02.891189",
   "total_sources_monitored": 50,
   "relevant_threats": [
     {
-      "title": "The Com\u2019s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
-      "link": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
-      "source": "Unit 42"
+      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+      "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+      "source": "The Decoder"
     },
     {
-      "title": "Why your coding agent looks like a C2 implant",
-      "link": "https://www.sysdig.com/blog/why-your-coding-agent-looks-like-a-c2-implant",
-      "source": "Sysdig Blog"
+      "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
+      "link": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+      "source": "The Decoder"
     },
     {
-      "title": "The citizen developer: Securing agentic AI use across your organization",
-      "link": "https://www.sysdig.com/blog/citizen-developer-securing-agentic-ai-use-across-organization",
-      "source": "Sysdig Blog"
+      "title": "US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases",
+      "link": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
+      "source": "The Decoder"
     },
     {
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "link": "https://openai.com/index/human-oversight-of-ai-research",
-      "source": "OpenAI News"
+      "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
+      "link": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+      "source": "The Decoder"
     },
     {
-      "title": "FBI warns of fake \u2018CITA Lab\u2019 company operating as North Korean front for blockchain attacks",
-      "link": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
-      "source": "The Record from Recorded Future News"
+      "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+      "link": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+      "source": "The Decoder"
     },
     {
-      "title": "More than 20 brands hit in 10 days as Britain\u2019s Christmas cyber breach wave spreads",
-      "link": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
-      "source": "The Record from Recorded Future News"
+      "title": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
+      "link": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+      "source": "The Decoder"
+    },
+    {
+      "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
+      "link": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+      "link": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "How to detect and defend against ARTEX AI agent activity in your AWS environment",
+      "link": "https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/",
+      "source": "AWS Security Blog"
+    },
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "AI | The Verge"
+    },
+    {
+      "title": "Of course AI can\u2019t make GTA VI",
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "AI | The Verge"
+    },
+    {
+      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+      "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+      "link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "a16z star Martin Casado on why we shouldn\u2019t fear an AI security apocalypse",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "source": "AI News & Artificial Intelligence | TechCrunch"
     },
     {
       "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
@@ -44,138 +89,18 @@
       "source": "AI News & Artificial Intelligence | TechCrunch"
     },
     {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "source": "AI News & Artificial Intelligence | TechCrunch"
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "source": "BleepingComputer"
     },
     {
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "source": "AI News & Artificial Intelligence | TechCrunch"
-    },
-    {
-      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-      "source": "All CISA Advisories"
-    },
-    {
-      "title": "Oracle24Shell: Pre-authentication RCE in Oracle Database (CVE-2026-127507)",
-      "link": "https://securitylabs.datadoghq.com/articles/oracle24shell-pre-authentication-rce-oracle-database/",
-      "source": "Datadog Security Labs"
-    },
-    {
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "source": "Hugging Face - Blog"
-    },
-    {
-      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-      "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-      "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-      "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-      "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "MCP Scans and AI-Named SSH Logins; PHP Security Update; Exploited Barracuda ESG Flaw (Dec 18 2026)",
-      "link": "https://isc.sans.edu/podcastdetail/10224",
-      "source": "SANS Internet Stormcenter Daily Cyber Security Podcast (Stormcast)"
-    },
-    {
-      "title": "In Other News: Deloitte Breach Affects 390k, Google\u2019s Gemini Titanium, Record Crypto Theft",
-      "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "Fake Job Interview Led to 1Password Data Breach",
-      "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
-      "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
-      "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "Meta\u2019s massive AI data center is putting Congress\u2019 new permitting law to the test",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "source": "AI | The Verge"
-    },
-    {
-      "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
-      "link": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
-      "link": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
-      "source": "The Decoder"
-    },
-    {
-      "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
-      "link": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
-      "link": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
-      "link": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
-      "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-      "source": "The Decoder"
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "source": "BleepingComputer"
     },
     {
       "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
       "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-      "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "1Password links November security breach to fake job interview",
-      "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
       "source": "BleepingComputer"
     }
   ]
