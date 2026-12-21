@@ -1,8 +1,23 @@
 {
   "date": "2026-12-21",
-  "last_updated": "2026-12-21T19:08:15.170836",
+  "last_updated": "2026-12-21T19:31:31.494892",
   "total_sources_monitored": 50,
   "relevant_threats": [
+    {
+      "title": "Proactive Leadership Communication; Mitel and SonicWall 0-Days; LiteLLM Patch (Dec 21st, 2026)",
+      "link": "https://isc.sans.edu/podcastdetail/10226",
+      "source": "SANS Internet Stormcenter Daily Cyber Security Podcast (Stormcast)"
+    },
+    {
+      "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+      "link": "https://therecord.media/eurostar-cyberattack-europe-trains",
+      "source": "The Record from Recorded Future News"
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face - Blog"
+    },
     {
       "title": "Anthropic debuts new models with controversial restrictions on AI research",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
@@ -27,61 +42,6 @@
       "title": "OpenAI says an experimental AI model unexpectedly trained a \u2018daughter\u2019 and wrote poetry",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
       "source": "AI | The Verge"
-    },
-    {
-      "title": "Introducing OpenAI Voyager",
-      "link": "https://openai.com/index/voyager",
-      "source": "OpenAI News"
-    },
-    {
-      "title": "AI-Powered ARTEX attacks target US chipmakers, federal agencies",
-      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Coinbase data breach exposes customer KYC verification information",
-      "link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Nestl\u00e9 data breach exposed information of 1 million accounts",
-      "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "European railway operator Eurostar discloses data breach",
-      "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "How SelectQuote Turned Compliance Into Better Access Control",
-      "link": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
-      "source": "darkreading"
-    },
-    {
-      "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
-      "link": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
-      "source": "darkreading"
-    },
-    {
-      "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
-      "link": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
-      "source": "darkreading"
-    },
-    {
-      "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
-      "link": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
-      "source": "darkreading"
-    },
-    {
-      "title": "Proactive Leadership Communication; Mitel and SonicWall 0-Days; LiteLLM Patch (Dec 21st, 2026)",
-      "link": "https://isc.sans.edu/podcastdetail/10226",
-      "source": "SANS Internet Stormcenter Daily Cyber Security Podcast (Stormcast)"
     },
     {
       "title": "Another AI employee leaves Google over frontier pacing concerns",
@@ -124,9 +84,9 @@
       "source": "AI News & Artificial Intelligence | TechCrunch"
     },
     {
-      "title": "Your AI agents are grading their own homework",
-      "link": "https://www.sysdig.com/blog/your-ai-agents-are-grading-their-own-homework",
-      "source": "Sysdig Blog"
+      "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+      "link": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+      "source": "The Decoder"
     },
     {
       "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
@@ -164,11 +124,6 @@
       "source": "The Decoder"
     },
     {
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "source": "Hugging Face - Blog"
-    },
-    {
       "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
       "link": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
       "source": "SecurityWeek"
@@ -204,9 +159,59 @@
       "source": "SecurityWeek"
     },
     {
-      "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
-      "link": "https://therecord.media/eurostar-cyberattack-europe-trains",
-      "source": "The Record from Recorded Future News"
+      "title": "Introducing OpenAI Voyager",
+      "link": "https://openai.com/index/voyager",
+      "source": "OpenAI News"
+    },
+    {
+      "title": "How SelectQuote Turned Compliance Into Better Access Control",
+      "link": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
+      "source": "darkreading"
+    },
+    {
+      "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
+      "link": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
+      "source": "darkreading"
+    },
+    {
+      "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
+      "link": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
+      "source": "darkreading"
+    },
+    {
+      "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
+      "link": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
+      "source": "darkreading"
+    },
+    {
+      "title": "Your AI agents are grading their own homework",
+      "link": "https://www.sysdig.com/blog/your-ai-agents-are-grading-their-own-homework",
+      "source": "Sysdig Blog"
+    },
+    {
+      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Nestl\u00e9 data breach exposed information of 1 million accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "European railway operator Eurostar discloses data breach",
+      "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "source": "BleepingComputer"
     },
     {
       "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
@@ -233,5 +238,6 @@
       "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
       "source": "The Hacker News"
     }
-  ]
+  ],
+  "trending_cves": []
 }

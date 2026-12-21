@@ -189,6 +189,13 @@
         <aside class="sidebar">
             <div class="sidebar-title">Trending Tags</div>
             <div class="tag-cloud" id="tag-cloud"></div>
+            
+            <div style="margin-top: 2rem; border-top: 1px solid var(--border-color); padding-top: 1.5rem;">
+                <div class="sidebar-title">Trending CVEs</div>
+                <div id="trending-cves" style="display: flex; flex-direction: column; gap: 0.5rem;">
+                    <!-- CVEs injected via JS -->
+                </div>
+            </div>
         </aside>
     </div>
 
@@ -290,6 +297,9 @@
                         year: 'numeric', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' 
                     });
                     
+                // ✅ Render Trending CVEs
+                renderTrendingCVEs(data.trending_cves || []);
+                
                 renderSidebar();
                 syncUIWithState();
                 applyFilters();
@@ -340,6 +350,22 @@
                     applyFilters();
                 });
             });
+        }
+
+        function renderTrendingCVEs(cves) {
+            const container = document.getElementById('trending-cves');
+            if (!cves || cves.length === 0) {
+                container.innerHTML = '<span style="font-size: 0.75rem; color: var(--meta-color);">No active CVEs detected today.</span>';
+                return;
+            }
+            
+            container.innerHTML = cves.map(c => 
+                `<a href="https://nvd.nist.gov/vuln/detail/${c.id}" target="_blank" rel="noopener noreferrer" 
+                   style="font-size: 0.8rem; color: var(--link-color); text-decoration: none; font-family: var(--font-mono); display: flex; justify-content: space-between; align-items: center;">
+                   <span>${c.id}</span>
+                   <span style="opacity: 0.6; font-size: 0.7rem;">(${c.mentions} mentions)</span>
+                 </a>`
+            ).join('');
         }
 
         function syncUIWithState() {
