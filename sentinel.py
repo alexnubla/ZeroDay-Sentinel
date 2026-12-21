@@ -106,31 +106,35 @@ def extract_trending_cves(entries):
         for cve in matches:
             cve_counts[cve] = cve_counts.get(cve, 0) + 1
             
-    # Return top 5 most mentioned CVEs
-    return sorted(cve_counts.items(), key=lambda x: x[1], reverse=True)[:5]
+    # Return top 15 most mentioned CVEs
+    return sorted(cve_counts.items(), key=lambda x: x[1], reverse=True)[:15]
 
 def save_dashboard_data(threats, source_count):
     """Saves daily snapshot AND maintains 7-day rolling history."""
     today = date.today().isoformat()
     
+    # ✅ CRITICAL: Call the extraction function here
+    trending_cves = extract_trending_cves(threats)
+    
     output = {
         "date": today,
         "last_updated": datetime.now().isoformat(),
         "total_sources_monitored": source_count,
-        "relevant_threats": threats
+        "relevant_threats": threats,
+        "trending_cves": [{"id": cve, "mentions": count} for cve, count in trending_cves]  # ✅ Add this line
     }
     
     os.makedirs("public/data", exist_ok=True)
     
-    # 1. Save as dated file for history navigation
+    # Save dated file
     with open(f"public/data/{today}.json", "w") as f:
         json.dump(output, f, indent=2)
         
-    # 2. Also keep 'threats.json' as default load target
+    # Save default file
     with open("public/data/threats.json", "w") as f:
         json.dump(output, f, indent=2)
     
-    # 3. Cleanup files older than 7 days to prevent repo bloat
+    # Cleanup old files (7 days)
     cutoff = date.today() - timedelta(days=7)
     for fname in os.listdir("public/data"):
         if fname.endswith(".json") and fname != "threats.json":
@@ -142,7 +146,8 @@ def save_dashboard_data(threats, source_count):
             except ValueError:
                 continue
                 
-    print(f"💾 Saved {today}.json | Total threats: {len(threats)}")
+    # ✅ Updated log message to confirm CVE extraction worked
+    print(f"💾 Saved {today}.json | Total threats: {len(threats)} | Trending CVEs: {len(trending_cves)}")
 
 def send_email(threats):
     """Formats and sends the threat digest via SMTP."""
