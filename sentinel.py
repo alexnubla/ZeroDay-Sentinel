@@ -94,6 +94,21 @@ def fetch_new_items(feeds, hours=24):
             continue
     return new_items
 
+def extract_trending_cves(entries):
+    """Extracts and ranks CVEs from threat entries."""
+    cve_pattern = re.compile(r'CVE-\d{4}-\d{4,7}')
+    cve_counts = {}
+    
+    for entry in entries:
+        # Search both title and summary/description
+        text_to_search = entry.get('title', '') + ' ' + entry.get('summary', '')
+        matches = cve_pattern.findall(text_to_search)
+        for cve in matches:
+            cve_counts[cve] = cve_counts.get(cve, 0) + 1
+            
+    # Return top 5 most mentioned CVEs
+    return sorted(cve_counts.items(), key=lambda x: x[1], reverse=True)[:5]
+
 def save_dashboard_data(threats, source_count):
     """Saves daily snapshot AND maintains 7-day rolling history."""
     today = date.today().isoformat()
