@@ -28,7 +28,9 @@ RELEVANT_KEYWORDS = [
     'supply chain', 'npm', 'pypi', 'container', 'kubernetes', 
     'privilege escalation', 'injection', 'bypass', 'jailbreak', 
     'prompt injection', 'agent', 'model release', 'iam', 'misconfiguration',
-    'csharp', '.net', 'php', 'soc2', 'compliance'
+    'csharp', '.net', 'php', 'soc2', 'compliance',
+    'ai-model-security', 'model-backdoor', 'weight-poisoning', 'inference-vuln', 
+    'agentic-exploit', 'compliance-risk', 'audit-gap'
 ]
 
 SKIP_KEYWORDS = [
