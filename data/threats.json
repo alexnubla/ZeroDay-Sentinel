@@ -1,12 +1,52 @@
 {
   "date": "2026-12-21",
-  "last_updated": "2026-12-21T19:50:58.336519",
+  "last_updated": "2026-12-21T20:02:48.306127",
   "total_sources_monitored": 50,
   "relevant_threats": [
     {
-      "title": "Why biologists sense an AI reckoning ahead",
-      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "source": "Artificial intelligence \u2013 MIT Technology Review"
+      "title": "Proactive Leadership Communication; Mitel and SonicWall 0-Days; LiteLLM Patch (Dec 21st, 2026)",
+      "link": "https://isc.sans.edu/podcastdetail/10226",
+      "source": "SANS Internet Stormcenter Daily Cyber Security Podcast (Stormcast)"
+    },
+    {
+      "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+      "link": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+      "link": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+      "link": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+      "link": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+      "link": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+      "link": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Konami Data Breach May Affect 2.2 Million Records",
+      "link": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "link": "https://openai.com/index/voyager",
+      "source": "OpenAI News"
     },
     {
       "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
@@ -34,49 +74,59 @@
       "source": "The Hacker News"
     },
     {
-      "title": "Introducing OpenAI Voyager",
-      "link": "https://openai.com/index/voyager",
-      "source": "OpenAI News"
+      "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+      "link": "https://therecord.media/eurostar-cyberattack-europe-trains",
+      "source": "The Record from Recorded Future News"
     },
     {
-      "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
-      "link": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
-      "source": "The Decoder"
+      "title": "How SelectQuote Turned Compliance Into Better Access Control",
+      "link": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
+      "source": "darkreading"
     },
     {
-      "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
-      "link": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
-      "source": "The Decoder"
+      "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
+      "link": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
+      "source": "darkreading"
     },
     {
-      "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
-      "link": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
-      "source": "The Decoder"
+      "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
+      "link": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
+      "source": "darkreading"
     },
     {
-      "title": "New York requires AI developers to disclose what data they train their models on",
-      "link": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
-      "source": "The Decoder"
+      "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
+      "link": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
+      "source": "darkreading"
     },
     {
-      "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
-      "link": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
-      "source": "The Decoder"
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "source": "AI | The Verge"
     },
     {
-      "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
-      "link": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
-      "source": "The Decoder"
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "source": "AI | The Verge"
     },
     {
-      "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
-      "link": "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
-      "source": "The Decoder"
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "source": "AI | The Verge"
     },
     {
-      "title": "Google admits in deleted post that AI answers are breaking the web's 25-year search contract",
-      "link": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
-      "source": "The Decoder"
+      "title": "When we look at AI all we see is ourselves",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "source": "AI | The Verge"
+    },
+    {
+      "title": "OpenAI says an experimental AI model unexpectedly trained a \u2018daughter\u2019 and wrote poetry",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "source": "AI | The Verge"
+    },
+    {
+      "title": "Your AI agents are grading their own homework",
+      "link": "https://www.sysdig.com/blog/your-ai-agents-are-grading-their-own-homework",
+      "source": "Sysdig Blog"
     },
     {
       "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
@@ -144,104 +194,54 @@
       "source": "AI News & Artificial Intelligence | TechCrunch"
     },
     {
-      "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
-      "link": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
-      "source": "SecurityWeek"
+      "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+      "link": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+      "source": "The Decoder"
     },
     {
-      "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
-      "link": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
-      "source": "SecurityWeek"
+      "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+      "link": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+      "source": "The Decoder"
     },
     {
-      "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
-      "link": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
-      "source": "SecurityWeek"
+      "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
+      "link": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
+      "source": "The Decoder"
     },
     {
-      "title": "British Tax Agency Data Breach Impacts 8.5 Million",
-      "link": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
-      "source": "SecurityWeek"
+      "title": "New York requires AI developers to disclose what data they train their models on",
+      "link": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+      "source": "The Decoder"
     },
     {
-      "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
-      "link": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
-      "source": "SecurityWeek"
+      "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+      "link": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+      "source": "The Decoder"
     },
     {
-      "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
-      "link": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
-      "source": "SecurityWeek"
+      "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+      "link": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
+      "source": "The Decoder"
     },
     {
-      "title": "Konami Data Breach May Affect 2.2 Million Records",
-      "link": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
-      "source": "SecurityWeek"
+      "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
+      "link": "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
+      "source": "The Decoder"
     },
     {
-      "title": "Proactive Leadership Communication; Mitel and SonicWall 0-Days; LiteLLM Patch (Dec 21st, 2026)",
-      "link": "https://isc.sans.edu/podcastdetail/10226",
-      "source": "SANS Internet Stormcenter Daily Cyber Security Podcast (Stormcast)"
-    },
-    {
-      "title": "Your AI agents are grading their own homework",
-      "link": "https://www.sysdig.com/blog/your-ai-agents-are-grading-their-own-homework",
-      "source": "Sysdig Blog"
-    },
-    {
-      "title": "How SelectQuote Turned Compliance Into Better Access Control",
-      "link": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
-      "source": "darkreading"
-    },
-    {
-      "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
-      "link": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
-      "source": "darkreading"
-    },
-    {
-      "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
-      "link": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
-      "source": "darkreading"
-    },
-    {
-      "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
-      "link": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
-      "source": "darkreading"
-    },
-    {
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "source": "AI | The Verge"
-    },
-    {
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "source": "AI | The Verge"
-    },
-    {
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "source": "AI | The Verge"
-    },
-    {
-      "title": "When we look at AI all we see is ourselves",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "source": "AI | The Verge"
-    },
-    {
-      "title": "OpenAI says an experimental AI model unexpectedly trained a \u2018daughter\u2019 and wrote poetry",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "source": "AI | The Verge"
-    },
-    {
-      "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
-      "link": "https://therecord.media/eurostar-cyberattack-europe-trains",
-      "source": "The Record from Recorded Future News"
+      "title": "Google admits in deleted post that AI answers are breaking the web's 25-year search contract",
+      "link": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
+      "source": "The Decoder"
     },
     {
       "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
       "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
       "source": "Hugging Face - Blog"
+    },
+    {
+      "title": "Why biologists sense an AI reckoning ahead",
+      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "source": "Artificial intelligence \u2013 MIT Technology Review"
     }
   ],
   "trending_cves": []
