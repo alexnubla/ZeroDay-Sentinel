@@ -278,34 +278,50 @@
             window.history.replaceState(null, '', newHash || window.location.pathname);
         }
 
-        async function loadData(dateStr) {
-            currentDate = dateStr;
-            const isWeekly = dateStr === 'weekly';
-            const url = isWeekly ? 'data/threats.json' : `data/${dateStr}.json`;
+async function loadData(dateStr) {
+    currentDate = dateStr;
+    const isWeekly = dateStr === 'weekly';
+    const url = isWeekly ? 'data/threats.json' : `data/${dateStr}.json`;
+    
+    try {
+        const response = await fetch(url + '?t=' + Date.now()); // Cache bust
+        if (!response.ok) throw new Error(`Failed to load ${url}`);
+        
+        const data = await response.json();
+        allThreats = data.relevant_threats || [];
+        
+        document.getElementById('last-updated').textContent = 
+            isWeekly ? 'Last 7 Days Aggregate' : 
+            new Date(data.last_updated).toLocaleDateString(undefined, { 
+                year: 'numeric', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' 
+            });
             
-            try {
-                const response = await fetch(url + '?t=' + Date.now()); // Cache bust
-                if (!response.ok) throw new Error(`Failed to load ${url}`);
-                
-                const data = await response.json();
-                allThreats = data.relevant_threats || [];
-                
-                document.getElementById('last-updated').textContent = 
-                    isWeekly ? 'Last 7 Days Aggregate' : 
-                    new Date(data.last_updated).toLocaleDateString(undefined, { 
-                        year: 'numeric', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' 
-                    });
-                    
-                renderSidebar();
-                syncUIWithState();
-                applyFilters();
-            } catch (error) {
-                document.getElementById('threat-feed').innerHTML = 
-                    `<li class="empty-state">⚠️ No data available for ${dateStr}. Check back later.</li>`;
-                console.error(error);
-            }
-        }
-
+        // ✅ NEW: Render Trending CVEs from JSON data
+        renderTrendingCVEs(data.trending_cves || []);
+        function renderTrendingCVEs(cves) {
+    const container = document.getElementById('trending-cves');
+    if (!cves || cves.length === 0) {
+        container.innerHTML = '<span style="font-size: 0.75rem; color: var(--meta-color);">No active CVEs detected today.</span>';
+        return;
+    }
+    
+    container.innerHTML = cves.map(c => 
+        `<a href="https://nvd.nist.gov/vuln/detail/${c.id}" target="_blank" rel="noopener noreferrer" 
+           style="font-size: 0.8rem; color: var(--link-color); text-decoration: none; font-family: var(--font-mono); display: flex; justify-content: space-between; align-items: center;">
+           <span>${c.id}</span>
+           <span style="opacity: 0.6; font-size: 0.7rem;">(${c.mentions} mentions)</span>
+         </a>`
+    ).join('');
+}
+        renderSidebar();
+        syncUIWithState();
+        applyFilters();
+    } catch (error) {
+        document.getElementById('threat-feed').innerHTML = 
+            `<li class="empty-state">⚠️ No data available for ${dateStr}. Check back later.</li>`;
+        console.error(error);
+    }
+}
         function getTags(threat) {
             const tags = new Set();
             const lowerTitle = threat.title.toLowerCase();
