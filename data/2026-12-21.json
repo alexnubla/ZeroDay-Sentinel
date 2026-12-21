@@ -1,38 +1,8 @@
 {
   "date": "2026-12-21",
-  "last_updated": "2026-12-21T21:55:32.585960",
+  "last_updated": "2026-12-21T22:34:00.733312",
   "total_sources_monitored": 51,
   "relevant_threats": [
-    {
-      "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
-      "link": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
-      "source": "darkreading"
-    },
-    {
-      "title": "How SelectQuote Turned Compliance Into Better Access Control",
-      "link": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
-      "source": "darkreading"
-    },
-    {
-      "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
-      "link": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
-      "source": "darkreading"
-    },
-    {
-      "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
-      "link": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
-      "source": "darkreading"
-    },
-    {
-      "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
-      "link": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
-      "source": "darkreading"
-    },
-    {
-      "title": "Proactive Leadership Communication; Mitel and SonicWall 0-Days; LiteLLM Patch (Dec 21st, 2026)",
-      "link": "https://isc.sans.edu/podcastdetail/10226",
-      "source": "SANS Internet Stormcenter Daily Cyber Security Podcast (Stormcast)"
-    },
     {
       "title": "Anthropic debuts new models with controversial restrictions on AI research",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
@@ -59,34 +29,34 @@
       "source": "AI | The Verge"
     },
     {
-      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-      "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-      "source": "The Hacker News"
+      "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+      "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+      "source": "BleepingComputer"
     },
     {
-      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-      "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-      "source": "The Hacker News"
+      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+      "source": "BleepingComputer"
     },
     {
-      "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-      "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-      "source": "The Hacker News"
+      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+      "source": "BleepingComputer"
     },
     {
-      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-      "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-      "source": "The Hacker News"
+      "title": "Nestl\u00e9 data breach exposed information of 1 million accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+      "source": "BleepingComputer"
     },
     {
-      "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-      "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
-      "source": "The Hacker News"
+      "title": "European railway operator Eurostar discloses data breach",
+      "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+      "source": "BleepingComputer"
     },
     {
-      "title": "Your AI agents are grading their own homework",
-      "link": "https://www.sysdig.com/blog/your-ai-agents-are-grading-their-own-homework",
-      "source": "Sysdig Blog"
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "source": "BleepingComputer"
     },
     {
       "title": "Introducing OpenAI Voyager",
@@ -99,44 +69,9 @@
       "source": "Artificial intelligence \u2013 MIT Technology Review"
     },
     {
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "source": "Hugging Face - Blog"
-    },
-    {
-      "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
-      "link": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
-      "link": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
-      "link": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "British Tax Agency Data Breach Impacts 8.5 Million",
-      "link": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
-      "link": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
-      "link": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "Konami Data Breach May Affect 2.2 Million Records",
-      "link": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
-      "source": "SecurityWeek"
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises \u2014then cashing in on it",
+      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "source": "AI News & Artificial Intelligence | TechCrunch"
     },
     {
       "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
@@ -184,6 +119,76 @@
       "source": "AI News & Artificial Intelligence | TechCrunch"
     },
     {
+      "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+      "source": "darkreading"
+    },
+    {
+      "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+      "link": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+      "source": "darkreading"
+    },
+    {
+      "title": "How SelectQuote Turned Compliance Into Better Access Control",
+      "link": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
+      "source": "darkreading"
+    },
+    {
+      "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
+      "link": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
+      "source": "darkreading"
+    },
+    {
+      "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
+      "link": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
+      "source": "darkreading"
+    },
+    {
+      "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
+      "link": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
+      "source": "darkreading"
+    },
+    {
+      "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+      "link": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+      "link": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+      "link": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+      "link": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+      "link": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+      "link": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Konami Data Breach May Affect 2.2 Million Records",
+      "link": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+      "link": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+      "source": "Unit 42"
+    },
+    {
       "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
       "link": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
       "source": "The Decoder"
@@ -224,39 +229,49 @@
       "source": "The Decoder"
     },
     {
+      "title": "Proactive Leadership Communication; Mitel and SonicWall 0-Days; LiteLLM Patch (Dec 21st, 2026)",
+      "link": "https://isc.sans.edu/podcastdetail/10226",
+      "source": "SANS Internet Stormcenter Daily Cyber Security Podcast (Stormcast)"
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face - Blog"
+    },
+    {
+      "title": "Your AI agents are grading their own homework",
+      "link": "https://www.sysdig.com/blog/your-ai-agents-are-grading-their-own-homework",
+      "source": "Sysdig Blog"
+    },
+    {
+      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+      "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+      "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+      "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+      "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+      "source": "The Hacker News"
+    },
+    {
       "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
       "link": "https://therecord.media/eurostar-cyberattack-europe-trains",
       "source": "The Record from Recorded Future News"
-    },
-    {
-      "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
-      "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-      "link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Nestl\u00e9 data breach exposed information of 1 million accounts",
-      "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "European railway operator Eurostar discloses data breach",
-      "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-      "source": "BleepingComputer"
     }
   ],
   "trending_cves": []
