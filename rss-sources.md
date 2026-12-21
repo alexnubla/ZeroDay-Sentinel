@@ -19,6 +19,13 @@ These are the sources the fetcher checks during each digest run.
 - Cofense — https://cofense.com/feed
 - SANS Internet Storm Center (Daily Podcast) — https://isc.sans.edu/dailypodcast.xml
 
+## Malware URLs & IOC Feeds (Technical/Blocklists)
+
+- URLhaus Recent Malware URLs — https://urlhaus.abuse.ch/downloads/text_recent/ (TXT)
+- URLhaus Full Malware URL List — https://urlhaus.abuse.ch/downloads/text/ (TXT)
+- URLhaus Database Export — https://urlhaus.abuse.ch/downloads/csv/ (CSV)
+- URLhaus Response Policy Zone — https://urlhaus.abuse.ch/downloads/rpz/ (RPZ)
+
 ## Government, Compliance & SOC2
 
 - CISA Known Exploited Vulnerabilities (KEV) - https://www.cisa.gov/known-exploited-vulnerabilities-catalog/rss.xml
@@ -42,6 +49,7 @@ These are the sources the fetcher checks during each digest run.
 - Datadog Security Labs — https://securitylabs.datadoghq.com/rss/feed.xml
 - Sysdig Blog — https://sysdig.com/feed/
 - Cloudflare Security Blog — https://blog.cloudflare.com/tag/security/rss/
+- Wiz Blog Research - https://www.wiz.io/feed/rss.xml
 
 
 ## Developer, Supply Chain & Language Specific
