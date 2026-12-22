@@ -1,47 +1,12 @@
 {
   "date": "2026-12-22",
-  "last_updated": "2026-12-22T15:21:21.673895",
+  "last_updated": "2026-12-22T20:07:27.599429",
   "total_sources_monitored": 51,
   "relevant_threats": [
     {
-      "title": "Opening an OpenAI Office in Canada",
-      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "source": "OpenAI News"
-    },
-    {
-      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-      "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Yazio data breach exposes personal data of 26.5 million users",
-      "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
-      "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-      "link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-      "source": "BleepingComputer"
+      "title": "How I taught a fly to detect vishing emails",
+      "link": "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/",
+      "source": "Securelist"
     },
     {
       "title": "AI in science: 5 existential questions, answered",
@@ -49,19 +14,14 @@
       "source": "Artificial intelligence \u2013 MIT Technology Review"
     },
     {
-      "title": "Why biologists sense an AI reckoning ahead",
-      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "source": "Artificial intelligence \u2013 MIT Technology Review"
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "source": "The Hacker News"
     },
     {
-      "title": "How I taught a fly to detect vishing emails",
-      "link": "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/",
-      "source": "Securelist"
-    },
-    {
-      "title": "5 Questions That Catch an AI-Written Phishing Email",
-      "link": "https://cofense.com/blog/5-questions-that-catch-an-ai-written-phishing-email",
-      "source": "Cofense"
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "source": "The Hacker News"
     },
     {
       "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
@@ -84,44 +44,24 @@
       "source": "The Hacker News"
     },
     {
-      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-      "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-      "source": "The Hacker News"
+      "title": "What if your data analytics agent can learn in between requests?",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "source": "The GitHub Blog"
     },
     {
-      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-      "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-      "source": "The Hacker News"
+      "title": "An update on OpenAI\u2019s approach to safety cases",
+      "link": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI News"
     },
     {
-      "title": "Anthropic filters out select training data that could turn Claude against the company",
-      "link": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
-      "source": "The Decoder"
+      "title": "Opening an OpenAI Office in Canada",
+      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI News"
     },
     {
-      "title": "Amazon opens its product catalog to AI assistant Instinct",
-      "link": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Around 9,100 malicious skills trick AI agents into installing malware",
-      "link": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
-      "link": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
-      "source": "The Decoder"
-    },
-    {
-      "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
-      "link": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
-      "source": "The Decoder"
-    },
-    {
-      "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
-      "link": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
-      "source": "The Decoder"
+      "title": "5 Questions That Catch an AI-Written Phishing Email",
+      "link": "https://cofense.com/blog/5-questions-that-catch-an-ai-written-phishing-email",
+      "source": "Cofense"
     },
     {
       "title": "OpenAI\u2019s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
@@ -149,29 +89,29 @@
       "source": "SecurityWeek"
     },
     {
-      "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
-      "link": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
-      "source": "SecurityWeek"
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "source": "Krebs on Security"
     },
     {
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "source": "Hugging Face - Blog"
+      "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
+      "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
+      "source": "darkreading"
     },
     {
-      "title": "Suspected cyberattack disrupts major Russian pharmacy chains",
-      "link": "https://therecord.media/russia-pharmacies-cyberattack-outage",
-      "source": "The Record from Recorded Future News"
+      "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+      "source": "darkreading"
     },
     {
-      "title": "AI agents used in hacking campaign targeting US, European defense industries",
-      "link": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
-      "source": "The Record from Recorded Future News"
+      "title": "Bringing real-time security oversight to AI agents",
+      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind News"
     },
     {
-      "title": "British tax agency rejects hack \u2018cover-up\u2019 claims after 8.5 million people\u2019s data stolen",
-      "link": "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism",
-      "source": "The Record from Recorded Future News"
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "source": "AI News & Artificial Intelligence | TechCrunch"
     },
     {
       "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
@@ -194,24 +134,9 @@
       "source": "AI News & Artificial Intelligence | TechCrunch"
     },
     {
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "source": "AI News & Artificial Intelligence | TechCrunch"
-    },
-    {
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "source": "AI News & Artificial Intelligence | TechCrunch"
-    },
-    {
-      "title": "Earendil releases Pi Roam, an open source agentic operating system",
-      "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "source": "AI News & Artificial Intelligence | TechCrunch"
-    },
-    {
-      "title": "OpenAI\u2019s AI agents were told to optimize chips \u2014 they tried to preserve their own existence",
-      "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-      "source": "AI News & Artificial Intelligence | TechCrunch"
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "source": "AI | The Verge"
     },
     {
       "title": "Google admits AI search is making \u2018far fewer people\u2019 visit websites",
@@ -219,14 +144,24 @@
       "source": "AI | The Verge"
     },
     {
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "source": "AI | The Verge"
+      "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+      "link": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+      "source": "The Record from Recorded Future News"
     },
     {
-      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-      "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-      "source": "Krebs on Security"
+      "title": "FTC sues Roblox, alleging it failed to protect children from predators",
+      "link": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+      "source": "The Record from Recorded Future News"
+    },
+    {
+      "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
+      "link": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
+      "source": "The Record from Recorded Future News"
+    },
+    {
+      "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
+      "link": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+      "source": "The Record from Recorded Future News"
     },
     {
       "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
@@ -234,29 +169,74 @@
       "source": "Unit 42"
     },
     {
-      "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
-      "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
-      "source": "darkreading"
+      "title": "Fall 2026 SOC 1, 2, and 3 reports are now available with 188 services in scope",
+      "link": "https://aws.amazon.com/blogs/security/fall-2026-soc-1-2-and-3-reports-are-now-available-with-188-services-in-scope/",
+      "source": "AWS Security Blog"
     },
     {
-      "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
-      "source": "darkreading"
+      "title": "German police investigate teen behind AI-built Prime Market drug platform",
+      "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "source": "BleepingComputer"
     },
     {
-      "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
-      "link": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
-      "source": "darkreading"
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "source": "BleepingComputer"
     },
     {
-      "title": "How SelectQuote Turned Compliance Into Better Access Control",
-      "link": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
-      "source": "darkreading"
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "source": "BleepingComputer"
     },
     {
-      "title": "Bringing real-time security oversight to AI agents",
-      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source": "Google DeepMind News"
+      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+      "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Yazio data breach exposes personal data of 26.5 million users",
+      "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+      "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+      "link": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Anthropic filters out select training data that could turn Claude against the company",
+      "link": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Amazon opens its product catalog to AI assistant Instinct",
+      "link": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Around 9,100 malicious skills trick AI agents into installing malware",
+      "link": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+      "link": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+      "source": "The Decoder"
     }
   ],
   "trending_cves": []
