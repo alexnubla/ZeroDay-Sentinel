@@ -1,37 +1,42 @@
 {
   "date": "2026-12-28",
-  "last_updated": "2026-12-28T15:53:37.539495",
+  "last_updated": "2026-12-28T23:36:23.120918",
   "total_sources_monitored": 51,
   "relevant_threats": [
     {
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan \u2018inevitable\u2019",
-      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "title": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
       "source": "AI News & Artificial Intelligence | TechCrunch"
     },
     {
-      "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
-      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "title": "Can a word-guessing game keep AI under control?",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "source": "AI News & Artificial Intelligence | TechCrunch"
+    },
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "AI News & Artificial Intelligence | TechCrunch"
+    },
+    {
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "source": "BleepingComputer"
     },
     {
       "title": "Mistral AI discloses breach, asks users to rotate credentials",
       "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
       "source": "BleepingComputer"
-    },
-    {
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-      "source": "The Hacker News"
     },
     {
       "title": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law",
@@ -52,6 +57,11 @@
       "title": "The AI race to where?",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
       "source": "AI | The Verge"
+    },
+    {
+      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+      "link": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+      "source": "The Decoder"
     },
     {
       "title": "Users could be liable for what AI agents do, even when they have little control over them",
@@ -79,6 +89,11 @@
       "source": "The Decoder"
     },
     {
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "source": "All CISA Advisories"
+    },
+    {
       "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
       "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
       "source": "SecurityWeek"
@@ -97,6 +112,41 @@
       "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
       "link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
       "source": "SecurityWeek"
+    },
+    {
+      "title": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "source": "The Hacker News"
     }
   ],
   "trending_cves": []
