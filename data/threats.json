@@ -1,22 +1,97 @@
 {
-  "date": "2026-12-28",
-  "last_updated": "2026-12-28T23:36:23.120918",
+  "date": "2026-12-29",
+  "last_updated": "2026-12-29T21:00:39.512030",
   "total_sources_monitored": 51,
   "relevant_threats": [
     {
-      "title": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
-      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "source": "AI News & Artificial Intelligence | TechCrunch"
+      "title": "3 AI Adoption Risks That Can Be Corrected \u2014 If You Act Now",
+      "link": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+      "source": "darkreading"
     },
     {
-      "title": "Can a word-guessing game keep AI under control?",
-      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "source": "AI News & Artificial Intelligence | TechCrunch"
+      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+      "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+      "source": "SecurityWeek"
     },
     {
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "source": "AI News & Artificial Intelligence | TechCrunch"
+      "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+      "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+      "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+      "link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+      "link": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Hacker steals code from two of Google's Gemini AI models",
+      "link": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+      "source": "The Decoder"
+    },
+    {
+      "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+      "link": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+      "source": "The Decoder"
+    },
+    {
+      "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+      "link": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Amazon's Health AI points out potential security flaws in its own code",
+      "link": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+      "source": "The Decoder"
+    },
+    {
+      "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+      "link": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+      "source": "The Decoder"
+    },
+    {
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Microsoft Defender fails to block malicious sites on iPhones",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "source": "BleepingComputer"
     },
     {
       "title": "Japan suspends some online services after My Number Portal breach",
@@ -29,124 +104,124 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-      "source": "BleepingComputer"
+      "title": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots",
+      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "AI News & Artificial Intelligence | TechCrunch"
     },
     {
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "source": "BleepingComputer"
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source": "AI News & Artificial Intelligence | TechCrunch"
     },
     {
-      "title": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "source": "AI | The Verge"
+      "title": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "AI News & Artificial Intelligence | TechCrunch"
     },
     {
-      "title": "I\u2019m ready to hand my inbox over to AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "source": "AI | The Verge"
+      "title": "Can a word-guessing game keep AI under control?",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "AI News & Artificial Intelligence | TechCrunch"
     },
     {
-      "title": "The year AI broke our faith in the written world",
-      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "source": "AI | The Verge"
-    },
-    {
-      "title": "The AI race to where?",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "source": "AI | The Verge"
-    },
-    {
-      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
-      "link": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Users could be liable for what AI agents do, even when they have little control over them",
-      "link": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
-      "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
-      "link": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
-      "source": "The Decoder"
-    },
-    {
-      "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
-      "link": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
-      "link": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
-      "source": "The Decoder"
-    },
-    {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
       "source": "All CISA Advisories"
     },
     {
-      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
-      "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
-      "source": "SecurityWeek"
+      "title": "Secure Behavior Management: What to Measure Beyond Training Completions",
+      "link": "https://cofense.com/blog/secure-behavior-management-what-to-measure-beyond-training-completions",
+      "source": "Cofense"
     },
     {
-      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
-      "link": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-      "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
-      "link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-      "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
       "source": "The Hacker News"
     },
     {
-      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-      "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
       "source": "The Hacker News"
     },
     {
-      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-      "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
       "source": "The Hacker News"
     },
     {
-      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-      "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
       "source": "The Hacker News"
     },
     {
-      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-      "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
       "source": "The Hacker News"
     },
     {
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
       "source": "The Hacker News"
     },
     {
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
       "source": "The Hacker News"
+    },
+    {
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+      "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users\u2019 GitHub OAuth Tokens",
+      "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+      "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+      "link": "https://therecord.media/playstation-privacy-policy-ai",
+      "source": "The Record from Recorded Future News"
+    },
+    {
+      "title": "Testing environment for two AI models penetrated by attacker, Google says",
+      "link": "https://therecord.media/google-gemini-cyberattack-ai",
+      "source": "The Record from Recorded Future News"
+    },
+    {
+      "title": "Citrix says breach exposed customers\u2019 device management credentials",
+      "link": "https://therecord.media/citrix-cyberattack-breach-cloud",
+      "source": "The Record from Recorded Future News"
+    },
+    {
+      "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
+      "link": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
+      "source": "The Record from Recorded Future News"
+    },
+    {
+      "title": "PlayStation has been training AI on your personal data for months",
+      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "AI | The Verge"
+    },
+    {
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "source": "The GitHub Blog"
     }
   ],
   "trending_cves": []
