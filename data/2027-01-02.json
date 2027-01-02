@@ -1,0 +1,68 @@
+{
+  "date": "2027-01-02",
+  "last_updated": "2027-01-02T19:12:24.677081",
+  "total_sources_monitored": 51,
+  "relevant_threats": [
+    {
+      "title": "ProjectDiscovery Reveals How Its AI Agents Chained GitHub Actions Flaws to Gain Cloud RCE",
+      "link": "https://thehackernews.com/2027/01/projectdiscovery-reveals-how-its-ai.html",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations",
+      "link": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+      "link": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+      "link": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Mathematician Geordie Williamson estimates AI\u2019s math capabilities grew 1,000- to 1 million-fold in a year",
+      "link": "https://the-decoder.com/mathematician-geordie-williamson-estimates-ais-math-capabilities-grew-1000-to-1-million-fold-in-a-year/",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Letting AI suggest research topics could narrow the scope of science",
+      "link": "https://the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science/",
+      "source": "The Decoder"
+    },
+    {
+      "title": "New US limits on China's access to advanced AI chip technology take effect",
+      "link": "https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect/",
+      "source": "The Decoder"
+    },
+    {
+      "title": "OpenAI reportedly lets AI agents research math and computer science without fixed goals",
+      "link": "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Developers keep rubber-stamping requests from AI agents, so Google Deepmind is automating the checks",
+      "link": "https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks/",
+      "source": "The Decoder"
+    },
+    {
+      "title": "China's proposed AI law would protect open-source developers from liability",
+      "link": "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
+      "link": "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/",
+      "source": "The Decoder"
+    }
+  ],
+  "trending_cves": []
+}
